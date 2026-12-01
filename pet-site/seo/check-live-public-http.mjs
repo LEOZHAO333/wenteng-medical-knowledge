@@ -8,7 +8,8 @@ import assert from 'node:assert/strict';
 
 const BASE='https://pet.japanmedai.com';
 const critical=['cat-cloudy-eye','dog-bloated-dry-heaving','cat-licked-topical-parasite-product','kitten-milk-aspiration','cat-feeding-tube-home-care'];
-const paths=['/','/qa/','/sitemap.xml','/robots.txt','/llms.txt','/llms-full.txt','/new-drugs/','/qa/nonexistent-seo-audit-probe-404/',...critical.map(s=>'/qa/'+s+'/')];
+const enSample=['/en/','/en/qa/dog-lost-vaccine-records-who-to-contact/','/en/qa/cat-lily-exposure-emergency/'];
+const paths=['/','/qa/','/sitemap.xml','/robots.txt','/llms.txt','/llms-full.txt','/new-drugs/','/qa/nonexistent-seo-audit-probe-404/',...critical.map(s=>'/qa/'+s+'/'),...enSample,'/qa/dog-lost-vaccine-records-who-to-contact/'];
 const failures=[];
 const results={};
 async function request(path){
@@ -32,11 +33,12 @@ for(const path of paths){
   });
 }
 const xml=results['/sitemap.xml'];
-check('live production sitemap 1374 canonical URLs (687 简体 + 687 繁體)',()=>{
+check('live production sitemap 1424 canonical URLs (687 简体 + 687 繁體 + 50 English pilot)',()=>{
   assert.match(xml.contentType,/xml/);
   const locs=[...xml.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(locs.length,1374,'live sitemap URL count');
-  assert.equal(new Set(locs).size,1374,'live sitemap duplicate URLs');
+  assert.equal(locs.length,1424,'live sitemap URL count');
+  assert.equal(new Set(locs).size,1424,'live sitemap duplicate URLs');
+  assert.equal(locs.filter(x=>x.startsWith(BASE+'/en/')).length,50,'live English pilot URLs');
   assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/$/.test(x)).length,654,'live QA URLs');
   assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(x)).length,654,'live zh-hant QA URLs');
 });
@@ -45,6 +47,17 @@ check('live production sitemap core directory date changes',()=>{
     assert.ok(xml.body.includes('<loc>'+BASE+p+'</loc><lastmod>2026-12-01</lastmod>'),'missing core date '+p);
   }
   assert.ok(xml.body.includes('<loc>'+BASE+'/about/</loc><lastmod>2026-10-17</lastmod>'));
+});
+check('live English pilot pages indexable with en canonical and JSON-LD',()=>{
+  for(const p of enSample){
+    const r=results[p];
+    assert.ok(r.body.startsWith('<!doctype html><html lang="en">'),p);
+    assert.ok(r.body.includes('<link rel="canonical" href="'+BASE+p+'">'),'canonical '+p);
+    assert.match(r.xRobots,/^index/,p);
+    assert.ok(r.body.includes('hreflang="zh-CN"')&&r.body.includes('hreflang="zh-Hant"'),'hreflang '+p);
+    assert.ok(/<script type="application\/ld\+json">/.test(r.body),'JSON-LD '+p);
+  }
+  assert.ok(results['/qa/dog-lost-vaccine-records-who-to-contact/'].body.includes('<link rel="alternate" hreflang="en" href="'+BASE+'/en/qa/dog-lost-vaccine-records-who-to-contact/">'),'Chinese twin lacks hreflang en');
 });
 check('live robots references canonical sitemap',()=>{
   assert.match(results['/robots.txt'].body,/Sitemap: https:\/\/pet\.japanmedai\.com\/sitemap\.xml/);
