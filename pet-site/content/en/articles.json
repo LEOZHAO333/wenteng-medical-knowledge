@@ -66,9 +66,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-not-eating-when-vet",
@@ -141,9 +141,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-diarrhea-blood",
@@ -212,9 +212,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-bloody-diarrhea-triage",
@@ -283,9 +283,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-licking-paws",
@@ -346,9 +346,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-seasonal-itch",
@@ -409,9 +409,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-circular-hair-loss-ringworm",
@@ -480,9 +480,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-black-ear-debris-ear-mites",
@@ -551,9 +551,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-recurrent-otitis-allergy",
@@ -622,9 +622,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-one-eye-closed",
@@ -697,9 +697,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-worsening-bad-breath",
@@ -768,9 +768,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-straining-to-urinate",
@@ -839,9 +839,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-recurrent-uti-urine-culture",
@@ -910,9 +910,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-night-cough-heart-check",
@@ -981,9 +981,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-lump-benign-or-malignant",
@@ -1052,9 +1052,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-ckd-staging",
@@ -1123,9 +1123,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-creatinine-single-high",
@@ -1194,9 +1194,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-home-subcutaneous-fluid-training",
@@ -1265,9 +1265,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "ckd-cat-quality-of-life-comfort-care",
@@ -1352,9 +1352,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-drinking-more-than-usual",
@@ -1423,9 +1423,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-drinking-eating-more-diabetes-check",
@@ -1506,9 +1506,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "senior-dog-unexplained-weight-loss",
@@ -1581,9 +1581,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "senior-dog-lost-at-home-cognitive-check",
@@ -1652,9 +1652,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-heart-murmur",
@@ -1723,9 +1723,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-heart-disease-sleeping-respiratory-rate",
@@ -1798,9 +1798,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "human-painkillers-dogs-cats",
@@ -1869,9 +1869,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-missed-dose-no-double",
@@ -1940,9 +1940,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-antibiotic-stop-early",
@@ -2007,9 +2007,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-share-leftover-medication",
@@ -2074,9 +2074,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-crush-medication-food",
@@ -2145,9 +2145,9 @@
    }
   ],
   "pharmacist": true,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-vomits-after-medication-redose",
@@ -2216,9 +2216,9 @@
    }
   ],
   "pharmacist": true,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "discharge-multiple-meds-verify",
@@ -2287,9 +2287,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "multi-pet-dog-cat-parasite-meds-mixup",
@@ -2362,9 +2362,9 @@
    }
   ],
   "pharmacist": true,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-ingestion-no-home-vomiting",
@@ -2437,9 +2437,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-chocolate-why-weight-and-type",
@@ -2512,9 +2512,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "cat-lily-exposure-emergency",
@@ -2587,9 +2587,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-xylitol-package-emergency",
@@ -2662,9 +2662,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-ate-grapes-no-symptoms",
@@ -2737,9 +2737,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-seizure-first-aid-video",
@@ -2808,9 +2808,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "puppy-first-vet-visit-what-to-bring",
@@ -2883,9 +2883,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "bought-puppy-health-records-to-keep",
@@ -2950,9 +2950,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-lost-vaccine-records-who-to-contact",
@@ -3025,9 +3025,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "dog-tick-removal-no-bare-hands",
@@ -3100,9 +3100,9 @@
    }
   ],
   "pharmacist": true,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "japan-pet-drug-names-same-ingredient",
@@ -3167,9 +3167,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "verify-japan-veterinary-new-drug-indication",
@@ -3238,9 +3238,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-international-move-quarantine-timeline",
@@ -3317,9 +3317,9 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  },
  {
   "slug": "pet-overseas-second-opinion-dicom",
@@ -3392,8 +3392,8 @@
    }
   ],
   "pharmacist": false,
-  "status": "draft",
-  "enReviewedAt": null,
-  "published": null
+  "status": "published",
+  "enReviewedAt": "2026-12-01",
+  "published": "2026-12-01"
  }
 ]

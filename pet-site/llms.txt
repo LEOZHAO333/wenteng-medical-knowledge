@@ -50,6 +50,12 @@
 - [奶猫喂奶时呛到，应该怎样立即求助？](https://pet.japanmedai.com/qa/kitten-milk-aspiration/)
 - [猫戴喂食管出院，主人必须学会哪些操作？](https://pet.japanmedai.com/qa/cat-feeding-tube-home-care/)
 
+## English edition (pilot, 50 pages)
+- [English edition home](https://pet.japanmedai.com/en/)
+- [About (English)](https://pet.japanmedai.com/en/about/)
+- [Editorial standards (English)](https://pet.japanmedai.com/en/editorial-standards/)
+- 47 English Q&A pages share content IDs with the vet-reviewed Chinese originals: https://pet.japanmedai.com/en/qa/<slug>/ (full list in llms-full.txt). Each English page states it was checked against the reviewed Chinese original.
+
 ## Optional
 - [日本宠物新药栏目（建设中）](https://pet.japanmedai.com/new-drugs/): 不可把此栏目当作已批准动物药目录。
 - [日本动物医药品检査所（NVAL）](https://www.maff.go.jp/nval/): 查询日本动物用药品批准、适用物种和相关监管状态。
