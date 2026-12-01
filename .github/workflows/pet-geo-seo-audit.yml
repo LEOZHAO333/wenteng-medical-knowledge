@@ -7,6 +7,9 @@ on:
       - 'pet-site/content/**'
       - 'pet-site/api/pet.js'
       - '.github/workflows/pet-geo-seo-audit.yml'
+      - 'pet-site/scripts/indexnow_notify.py'
+      - 'pet-site/scripts/test_indexnow_notify.py'
+      - 'pet-site/indexnow-approved-urls.txt'
 
 permissions:
   contents: read
@@ -17,6 +20,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: IndexNow guard regression tests
+        run: python3 -m unittest discover -s pet-site/scripts -p 'test_indexnow_notify.py'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
