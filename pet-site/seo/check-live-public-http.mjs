@@ -32,11 +32,11 @@ for(const path of paths){
   });
 }
 const xml=results['/sitemap.xml'];
-check('live production sitemap 1366 canonical URLs (683 简体 + 683 繁體)',()=>{
+check('live production sitemap 1374 canonical URLs (687 简体 + 687 繁體)',()=>{
   assert.match(xml.contentType,/xml/);
   const locs=[...xml.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(locs.length,1366,'live sitemap URL count');
-  assert.equal(new Set(locs).size,1366,'live sitemap duplicate URLs');
+  assert.equal(locs.length,1374,'live sitemap URL count');
+  assert.equal(new Set(locs).size,1374,'live sitemap duplicate URLs');
   assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/$/.test(x)).length,654,'live QA URLs');
   assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(x)).length,654,'live zh-hant QA URLs');
 });
