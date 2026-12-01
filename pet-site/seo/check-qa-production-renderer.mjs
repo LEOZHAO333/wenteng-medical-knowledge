@@ -14,6 +14,7 @@ const require=createRequire(import.meta.url);
 const modulePath=require.resolve('../api/pet.js');
 const BASE='https://pet.japanmedai.com';
 const isArticleUrl=url=>/^https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/$/.test(url);
+const isHantArticleUrl=url=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(url);
 const errors=[];
 let checks=0;
 const check=(name,fn)=>{try{fn();checks++;}catch(e){errors.push(name+': '+e.message);}};
@@ -42,19 +43,20 @@ const sitemap=render(prod,'sitemap.xml');
 const links=extractSitemap(sitemap.body);
 const byUrl=new Map(links.map(x=>[x.url,x.lastmod]));
 
-check('production sitemap HTTP response and 349 URL entries',()=>{
+check('production sitemap HTTP response and 1366 URL entries (683 简体 + 683 繁體)',()=>{
   assert.equal(sitemap.statusCode,200);
   assert.match(sitemap.headers['content-type'],/application\/xml/);
-  assert.equal(links.length,349);
-  assert.equal(byUrl.size,349,'duplicate sitemap URL');
-  assert.equal(links.filter(x=>isArticleUrl(x.url)).length,320);
+  assert.equal(links.length,1366);
+  assert.equal(byUrl.size,1366,'duplicate sitemap URL');
+  assert.equal(links.filter(x=>isArticleUrl(x.url)).length,654);
+  assert.equal(links.filter(x=>isHantArticleUrl(x.url)).length,654);
   assert.ok(links.every(x=>x.url.startsWith(BASE+'/')));
 });
 check('four updated directory lastmod, About unchanged',()=>{
-  for(const p of ['', 'cat/', 'dog/', 'qa/'])assert.equal(byUrl.get(BASE+'/'+p),'2026-11-21',p);
+  for(const p of ['', 'cat/', 'dog/', 'qa/'])assert.equal(byUrl.get(BASE+'/'+p),'2026-12-01',p);
   assert.equal(byUrl.get(BASE+'/about/'),'2026-10-17');
 });
-check('320 article URL records resolve to HTTP 200 and correct canonical',()=>{
+check('654 article URL records resolve to HTTP 200 and correct canonical',()=>{
   const qa=links.filter(x=>isArticleUrl(x.url));
   for(const {url} of qa){
     const slug=url.slice(BASE.length+1,-1);
@@ -102,14 +104,36 @@ check('robots and non-indexable pages',()=>{
   assert.equal(unknown.statusCode,404);
   assert.equal(unknown.headers['x-robots-tag'],'noindex, follow');
 });
-check('AI static index covers all 320 sitemap article URLs exactly once',()=>{
+check('AI static index covers all 654 sitemap article URLs exactly once',()=>{
   const full=readFileSync(resolve(dir,'../llms-full.txt'),'utf8');
   const indexed=[...full.matchAll(/https:\/\/pet\.japanmedai\.com\/qa\/([a-z0-9-]+)\/\)/g)]
     .map(m=>BASE+'/qa/'+m[1]+'/');
-  assert.equal(indexed.length,320);
-  assert.equal(new Set(indexed).size,320);
+  assert.equal(indexed.length,654);
+  assert.equal(new Set(indexed).size,654);
   const sitemapQA=new Set(links.filter(x=>isArticleUrl(x.url)).map(x=>x.url));
   for(const url of indexed)assert.ok(sitemapQA.has(url),url);
+});
+check('繁體版 /zh-hant/ twins: every sitemap URL renders with zh-Hant canonical, reciprocal hreflang and prefixed links',()=>{
+  const hantPath=require.resolve('../api/pet-hant.js');
+  process.env.VERCEL_ENV='production';delete require.cache[hantPath];
+  const hant=require(hantPath);
+  const hantLinks=links.filter(x=>x.url.startsWith(BASE+'/zh-hant/'));
+  assert.equal(hantLinks.length,683);
+  for(const {url} of hantLinks){
+    const rel=url.slice((BASE+'/zh-hant/').length).replace(/\/$/,'');
+    const page=render(hant,rel);
+    assert.equal(page.statusCode,200,url);
+    assert.equal(page.headers['x-robots-tag'],'index, follow',url);
+    assert.ok(page.body.includes('<html lang="zh-Hant">'),url);
+    assert.ok(page.body.includes('<link rel="canonical" href="'+url+'">'),url);
+    assert.ok(page.body.includes('<link rel="alternate" hreflang="zh-CN" href="'+BASE+'/'+(rel?rel+'/':'')+'">'),url);
+    assert.ok(!/href="\/(?!pet\/|zh-hant\/)/.test(page.body),'unprefixed internal link '+url);
+    const simp=render(prod,rel);
+    assert.ok(simp.body.includes('<link rel="alternate" hreflang="zh-Hant" href="'+url+'">'),'simplified page lacks hreflang to '+url);
+  }
+  for(const p of ['sitemap.xml','robots.txt','llms.txt'])assert.equal(render(hant,p).statusCode,404,p);
+  const sample=render(hant,'qa/cat-dandruff').body;
+  assert.ok(sample.includes('本文經日本獸醫師審核')&&sample.includes('立即就醫訊號'),'Taiwan wording sample');
 });
 check('preview pages noindex and preview sitemap empty',()=>{
   const preview=handlerFor('preview');
@@ -119,5 +143,5 @@ check('preview pages noindex and preview sitemap empty',()=>{
   const previewMap=render(preview,'sitemap.xml');
   assert.equal(extractSitemap(previewMap.body).length,0);
 });
-console.log(JSON.stringify({audit:'pet-local-renderer-SEO-contract',mode:'local-renderer-only-no-network',checks,expectedChecks:7,articleSitemapCount:links.filter(x=>isArticleUrl(x.url)).length,errors},null,2));
+console.log(JSON.stringify({audit:'pet-local-renderer-SEO-contract',mode:'local-renderer-only-no-network',checks,expectedChecks:8,articleSitemapCount:links.filter(x=>isArticleUrl(x.url)).length,errors},null,2));
 if(errors.length)process.exitCode=1;

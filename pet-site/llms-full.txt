@@ -2,7 +2,7 @@
 
 > Official brand: 日宠通（RiChongTong）｜日本宠物健康知识站。Official origin: https://pet.japanmedai.com/ 。运营方：文腾株式会社（Bunto Co., Ltd.）。本文件用于协助检索与摘要，不是执业兽医意见，也不负责授予或撤销网站索引权限。
 
-文档更新日期：2026-11-21。本站共有320篇犬猫健康问答。本文件不提供针对单个动物的处方或治疗建议。
+文档更新日期：2026-12-01。本站共有654篇犬猫健康问答。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
 
 ## 一、品牌与内容范围
 
@@ -44,6 +44,7 @@
 - [日本宠物新药（建设中）](https://pet.japanmedai.com/new-drugs/)
 - [关于与编辑原则](https://pet.japanmedai.com/about/)
 - [精简 AI 入口](https://pet.japanmedai.com/llms.txt)
+- [繁體中文版（台灣用語）](https://pet.japanmedai.com/zh-hant/)
 
 ## 主题专题（20个）
 - [专题总览](https://pet.japanmedai.com/topics/)
@@ -79,7 +80,7 @@
 > 本文件是 AI 内容解释与来源导航文档，不是日本动物医疗许可证明，不提供商品购买、处方或跨境兽药销售入口。
 
 
-## 七、320篇健康问答索引（2026-11-21）
+## 七、654篇健康问答索引（2026-12-01）
 
 每个链接对应一篇独立问答页，后附主题分类。
 
@@ -428,3 +429,389 @@
 - [猫肿瘤疼痛不明显，主人能观察哪些日常变化？](https://pet.japanmedai.com/qa/cat-tumor-hidden-pain-signs/) — 心脏与肿瘤
 - [宠物化疗期间，家里清洁要听哪些具体指导？](https://pet.japanmedai.com/qa/pet-chemo-home-cleaning/) — 心脏与肿瘤
 - [宠物化疗会不会很难受，怎样问清预期影响？](https://pet.japanmedai.com/qa/pet-chemo-side-effects-questions/) — 心脏与肿瘤
+
+### 犬猫常见问题补充（2026-12-01新增334篇）
+
+#### 检查与复诊沟通（28篇）
+- [宠物就诊时主人很紧张，怎样提前写一张问题单？](https://pet.japanmedai.com/qa/vet-visit-question-list-nervous-owner/) — 检查与复诊沟通
+- [宠物做感染检测阴性，就能完全排除感染吗？](https://pet.japanmedai.com/qa/pet-infection-test-negative-limits/) — 检查与复诊沟通
+- [病理报告有看不懂的词，怎样向医生问清？](https://pet.japanmedai.com/qa/pathology-report-terms-ask-vet/) — 检查与复诊沟通
+- [检查前说要镇静，主人需要了解哪些原因？](https://pet.japanmedai.com/qa/pre-exam-sedation-reasons/) — 检查与复诊沟通
+- [宠物CT和磁共振，医生各想解决什么问题？](https://pet.japanmedai.com/qa/pet-ct-vs-mri-purpose/) — 检查与复诊沟通
+- [拍片没发现问题，为什么还可能需要超声？](https://pet.japanmedai.com/qa/xray-normal-why-ultrasound-next/) — 检查与复诊沟通
+- [宠物两家医院化验值不同，怎样比较才合理？](https://pet.japanmedai.com/qa/lab-values-two-clinics-compare/) — 检查与复诊沟通
+- [猫紧张会影响哪些检查结果，采血前怎么准备？](https://pet.japanmedai.com/qa/cat-stress-lab-results-prep/) — 检查与复诊沟通
+- [宠物贫血，怎样问清严重程度和下一步检查？](https://pet.japanmedai.com/qa/pet-anemia-severity-next-tests/) — 检查与复诊沟通
+- [狗白细胞升高，就一定要用抗菌药吗？](https://pet.japanmedai.com/qa/dog-high-wbc-antibiotics-needed/) — 检查与复诊沟通
+- [决定给宠物做手术前，如何比较预期收益和照护负担？](https://pet.japanmedai.com/qa/surgery-decision-benefit-care-burden/) — 检查与复诊沟通
+- [宠物住院期间，怎样问到有用的每日更新？](https://pet.japanmedai.com/qa/pet-hospitalized-useful-daily-update/) — 检查与复诊沟通
+- [宠物出院时哪些情况必须写进紧急联系清单？](https://pet.japanmedai.com/qa/discharge-emergency-contact-checklist/) — 检查与复诊沟通
+- [宠物手术同意书，看不懂的地方该怎么问？](https://pet.japanmedai.com/qa/pet-surgery-consent-form-questions/) — 检查与复诊沟通
+- [宠物心肾功能有异常，手术风险如何沟通？](https://pet.japanmedai.com/qa/heart-kidney-abnormal-surgery-risk-talk/) — 检查与复诊沟通
+- [短鼻狗要做手术，术前有哪些额外问题要问？](https://pet.japanmedai.com/qa/brachycephalic-dog-presurgery-questions/) — 检查与复诊沟通
+- [宠物麻醉监护包括什么，主人怎样问得明白？](https://pet.japanmedai.com/qa/anesthesia-monitoring-what-to-ask/) — 检查与复诊沟通
+- [猫狗手术前禁食禁水，为什么不能照抄别人的时间？](https://pet.japanmedai.com/qa/presurgery-fasting-follow-own-hospital/) — 检查与复诊沟通
+- [宠物年度体检后，怎样把结果变成一份跟进清单？](https://pet.japanmedai.com/qa/annual-checkup-results-follow-up-list/) — 检查与复诊沟通
+- [老狗体检发现轻微异常，需要立刻治疗吗？](https://pet.japanmedai.com/qa/senior-dog-mild-checkup-abnormality/) — 检查与复诊沟通
+- [狗血常规正常，代表全身都没问题吗？](https://pet.japanmedai.com/qa/dog-normal-cbc-not-whole-picture/) — 检查与复诊沟通
+- [狗有慢性病，疫苗计划需要个别讨论吗？](https://pet.japanmedai.com/qa/dog-chronic-illness-vaccine-plan/) — 检查与复诊沟通
+- [狗疫苗本丢了，补记录前先联系谁？](https://pet.japanmedai.com/qa/dog-lost-vaccine-records-who-to-contact/) — 检查与复诊沟通
+- [猫生病正在吃药，疫苗时间要调整吗？](https://pet.japanmedai.com/qa/cat-on-medication-vaccine-timing/) — 检查与复诊沟通
+- [猫疫苗抗体检测，能回答哪些问题？](https://pet.japanmedai.com/qa/cat-vaccine-antibody-titer-test/) — 检查与复诊沟通
+- [成年猫从没打过疫苗，补种计划怎么定？](https://pet.japanmedai.com/qa/adult-cat-never-vaccinated-catch-up/) — 检查与复诊沟通
+- [猫打疫苗后不爱动，哪些情况要联系医院？](https://pet.japanmedai.com/qa/cat-lethargic-after-vaccine/) — 检查与复诊沟通
+- [猫每次打疫苗前，医生为什么先问食欲和精神？](https://pet.japanmedai.com/qa/cat-pre-vaccine-appetite-energy-questions/) — 检查与复诊沟通
+
+#### 心脏与呼吸（25篇）
+- [狗心脏病又有肾病，为什么复查更重要？](https://pet.japanmedai.com/qa/dog-heart-and-kidney-disease-rechecks/) — 心脏与呼吸
+- [狗心脏病药很多，如何做一张不易喂错的药表？](https://pet.japanmedai.com/qa/dog-heart-meds-chart-avoid-mixups/) — 心脏与呼吸
+- [心脏病狗还能散步多久，应该看哪些表现？](https://pet.japanmedai.com/qa/heart-dog-walk-tolerance-signs/) — 心脏与呼吸
+- [狗吃利尿药后尿多，需要限制饮水吗？](https://pet.japanmedai.com/qa/dog-diuretic-urination-water-access/) — 心脏与呼吸
+- [狗心脏变大和心衰，是一回事吗？](https://pet.japanmedai.com/qa/dog-enlarged-heart-vs-heart-failure/) — 心脏与呼吸
+- [狗年纪大了发现心杂音，要立即开始吃药吗？](https://pet.japanmedai.com/qa/senior-dog-new-murmur-start-meds-or-not/) — 心脏与呼吸
+- [猫心脏病需要限制活动吗，如何问清程度？](https://pet.japanmedai.com/qa/cat-heart-disease-activity-limits/) — 心脏与呼吸
+- [心脏病猫搬家或寄养，怎样提前安排？](https://pet.japanmedai.com/qa/heart-cat-moving-boarding-prep/) — 心脏与呼吸
+- [猫心脏药吃漏了一次，可以下一次加倍吗？](https://pet.japanmedai.com/qa/cat-missed-heart-med-no-double/) — 心脏与呼吸
+- [猫心脏复查，为什么不同时间结果可能不一样？](https://pet.japanmedai.com/qa/cat-heart-recheck-results-vary/) — 心脏与呼吸
+- [猫有心脏问题，还能做绝育或洗牙吗？](https://pet.japanmedai.com/qa/heart-cat-spay-or-dental-anesthesia/) — 心脏与呼吸
+- [狗从寄养店回来开始咳嗽，需要告诉其他主人吗？](https://pet.japanmedai.com/qa/dog-cough-after-boarding-tell-others/) — 心脏与呼吸
+- [狗流鼻血，去医院前该避免哪些动作？](https://pet.japanmedai.com/qa/dog-nosebleed-what-not-to-do/) — 心脏与呼吸
+- [狗咳嗽时还适合戴项圈吗？](https://pet.japanmedai.com/qa/coughing-dog-collar-or-harness/) — 心脏与呼吸
+- [狗散步没走几步就喘，需要查心肺吗？](https://pet.japanmedai.com/qa/dog-winded-on-short-walks-heart-lungs/) — 心脏与呼吸
+- [短鼻狗打呼噜很响，什么情况值得评估？](https://pet.japanmedai.com/qa/brachy-dog-loud-snoring-when-assess/) — 心脏与呼吸
+- [狗兴奋后像倒吸气，是反向喷嚏还是别的问题？](https://pet.japanmedai.com/qa/dog-reverse-sneeze-or-other-problem/) — 心脏与呼吸
+- [狗咳嗽像被东西卡住，要拍多久的视频？](https://pet.japanmedai.com/qa/dog-choking-cough-video-how-long/) — 心脏与呼吸
+- [多猫家庭有一只咳嗽，怎样安排就医和分开照顾？](https://pet.japanmedai.com/qa/multi-cat-one-coughing-care-plan/) — 心脏与呼吸
+- [猫哮喘用吸入装置，主人需要学哪些操作？](https://pet.japanmedai.com/qa/cat-asthma-inhaler-owner-skills/) — 心脏与呼吸
+- [猫呼吸声变大，睡着和醒着都要记录吗？](https://pet.japanmedai.com/qa/cat-noisy-breathing-record-asleep-awake/) — 心脏与呼吸
+- [猫鼻子不通不吃饭，怎么和医生讨论照护？](https://pet.japanmedai.com/qa/cat-stuffy-nose-not-eating-care-plan/) — 心脏与呼吸
+- [猫鼻涕只有一边有，复诊时要强调吗？](https://pet.japanmedai.com/qa/cat-one-sided-nasal-discharge-emphasize/) — 心脏与呼吸
+- [猫鼻子干就一定生病了吗？](https://pet.japanmedai.com/qa/cat-dry-nose-not-always-sick/) — 心脏与呼吸
+- [猫咳嗽像吐毛，主人怎么拍出区别？](https://pet.japanmedai.com/qa/cat-cough-or-hairball-video-tips/) — 心脏与呼吸
+
+#### 行为与环境（23篇）
+- [家里有婴儿，宠物进卧室的安排怎样讨论？](https://pet.japanmedai.com/qa/baby-at-home-pet-bedroom-rules/) — 行为与环境
+- [狗睡觉时被孩子碰到会吼，家庭规则怎么定？](https://pet.japanmedai.com/qa/dog-growls-when-child-touches-sleeping/) — 行为与环境
+- [孩子总想抱猫，怎么教他识别猫不愿意的信号？](https://pet.japanmedai.com/qa/child-learn-cat-avoid-signals/) — 行为与环境
+- [两只狗体型差很大，玩耍时怎么观察是否过度？](https://pet.japanmedai.com/qa/dogs-size-difference-play-safety/) — 行为与环境
+- [宠物压力大时，主人反复抱它安慰一定有用吗？](https://pet.japanmedai.com/qa/stressed-pet-repeated-comforting/) — 行为与环境
+- [宠物行为咨询前，一段视频怎样拍才有参考价值？](https://pet.japanmedai.com/qa/pet-behavior-consult-video-tips/) — 行为与环境
+- [狗最近喜欢独处，什么时候应先去医院？](https://pet.japanmedai.com/qa/dog-seeking-solitude-when-vet/) — 行为与环境
+- [狗见人就兴奋扑跳，怎样兼顾训练和身体负担？](https://pet.japanmedai.com/qa/dog-jumps-on-people-training-body-load/) — 行为与环境
+- [狗睡觉总惊醒，哪些环境和健康因素要记录？](https://pet.japanmedai.com/qa/dog-wakes-startled-sleep-factors/) — 行为与环境
+- [狗不愿出门，怎样分清害怕和行动疼痛？](https://pet.japanmedai.com/qa/dog-refuses-walk-fear-or-pain/) — 行为与环境
+- [狗一直舔空气、吞咽，能只当成怪习惯吗？](https://pet.japanmedai.com/qa/dog-licking-air-swallowing/) — 行为与环境
+- [狗突然护食，可能和身体不舒服有关吗？](https://pet.japanmedai.com/qa/dog-sudden-food-guarding-illness/) — 行为与环境
+- [狗听到门铃就抖，怎样记录触发它的情境？](https://pet.japanmedai.com/qa/dog-doorbell-trembling-trigger-log/) — 行为与环境
+- [狗独自在家拆家，是报复还是需要评估分离压力？](https://pet.japanmedai.com/qa/dog-destroys-home-alone-separation/) — 行为与环境
+- [猫总睡在猫砂盆里，是舒服还是有问题？](https://pet.japanmedai.com/qa/cat-sleeps-in-litter-box/) — 行为与环境
+- [猫总啃塑料袋，要从哪些生活细节排查？](https://pet.japanmedai.com/qa/cat-chews-plastic-bags/) — 行为与环境
+- [猫在主人走后嚎叫，怎样确认实际发生了什么？](https://pet.japanmedai.com/qa/cat-howls-after-owner-leaves/) — 行为与环境
+- [猫一直盯墙发呆，什么情况值得拍给医生看？](https://pet.japanmedai.com/qa/cat-staring-at-wall-when-film/) — 行为与环境
+- [猫搬家后乱抓家具，怎样安排更合适的抓挠位置？](https://pet.japanmedai.com/qa/cat-scratches-furniture-after-move/) — 行为与环境
+- [猫总在半夜叫人起床，先检查哪些需求？](https://pet.japanmedai.com/qa/cat-wakes-owner-at-night-needs/) — 行为与环境
+- [猫一见陌生人就躲，主人需要强迫它社交吗？](https://pet.japanmedai.com/qa/cat-hides-from-strangers-no-forcing/) — 行为与环境
+- [猫突然不让摸，是脾气变坏还是身体不舒服？](https://pet.japanmedai.com/qa/cat-suddenly-refuses-petting/) — 行为与环境
+- [家里有老狗，新来的小狗怎样安排互动？](https://pet.japanmedai.com/qa/senior-dog-new-puppy-introduction/) — 行为与环境
+
+#### 幼宠与初次就医（20篇）
+- [幼犬第一次去宠物医院，带什么能减少慌乱？](https://pet.japanmedai.com/qa/puppy-first-vet-visit-what-to-bring/) — 幼宠与初次就医
+- [幼犬瘦小，补钙前为什么应先评估饮食？](https://pet.japanmedai.com/qa/small-puppy-calcium-supplement-diet-first/) — 幼宠与初次就医
+- [买来的幼犬健康承诺，哪些记录应该留下？](https://pet.japanmedai.com/qa/bought-puppy-health-records-to-keep/) — 幼宠与初次就医
+- [幼犬第一次洗澡前，要先确认哪些健康条件？](https://pet.japanmedai.com/qa/puppy-first-bath-health-check/) — 幼宠与初次就医
+- [幼犬过早进行高强度跑跳，应该担心什么？](https://pet.japanmedai.com/qa/puppy-high-impact-exercise-risks/) — 幼宠与初次就医
+- [幼犬不喜欢被摸脚，看病前可以怎样适应？](https://pet.japanmedai.com/qa/puppy-paw-handling-vet-prep/) — 幼宠与初次就医
+- [幼犬吃奶后从鼻子冒奶，应该怎么办？](https://pet.japanmedai.com/qa/puppy-milk-from-nose-after-feeding/) — 幼宠与初次就医
+- [幼犬肚子有个小鼓包，第一次体检该问什么？](https://pet.japanmedai.com/qa/puppy-belly-bump-first-checkup/) — 幼宠与初次就医
+- [小狗脚步不稳，是年龄小还是要检查？](https://pet.japanmedai.com/qa/puppy-wobbly-walking-check/) — 幼宠与初次就医
+- [幼犬便便次数多，如何记录是否偏离平时？](https://pet.japanmedai.com/qa/puppy-frequent-stools-log/) — 幼宠与初次就医
+- [幼犬总吃地上的东西，散步时怎样减少风险？](https://pet.japanmedai.com/qa/puppy-scavenging-on-walks/) — 幼宠与初次就医
+- [小狗刚到家不吃不喝，什么时候联系医院？](https://pet.japanmedai.com/qa/new-puppy-not-eating-drinking/) — 幼宠与初次就医
+- [小猫第一年的健康档案，需要保留哪些东西？](https://pet.japanmedai.com/qa/kitten-first-year-health-file/) — 幼宠与初次就医
+- [小猫睡得特别多，怎样看精神状态更准确？](https://pet.japanmedai.com/qa/kitten-sleeps-a-lot-alertness-check/) — 幼宠与初次就医
+- [小猫打喷嚏，新家应先做好哪些观察？](https://pet.japanmedai.com/qa/new-kitten-sneezing-first-observations/) — 幼宠与初次就医
+- [小猫从奶换成主食，怎样向医生确认过渡方法？](https://pet.japanmedai.com/qa/kitten-weaning-solid-food-ask-vet/) — 幼宠与初次就医
+- [小猫体重不长，记录喂食量有用吗？](https://pet.japanmedai.com/qa/kitten-not-gaining-weight-feeding-log/) — 幼宠与初次就医
+- [小猫肚子圆鼓鼓，是吃饱还是需要检查？](https://pet.japanmedai.com/qa/kitten-round-belly-eaten-or-check/) — 幼宠与初次就医
+- [小猫第一晚一直叫，怎么安排睡觉空间？](https://pet.japanmedai.com/qa/kitten-first-night-crying-sleep-setup/) — 幼宠与初次就医
+- [幼犬疫苗还没打完，怎么兼顾健康和社会化？](https://pet.japanmedai.com/qa/puppy-incomplete-vaccines-socialization/) — 幼宠与初次就医
+
+#### 多宠与传染（19篇）
+- [猫白血病病毒筛查阳性，需要再确认吗？](https://pet.japanmedai.com/qa/cat-felv-screening-positive-confirm/) — 多宠与传染
+- [猫传腹治疗期间，怎样避免只盯着一个化验数字？](https://pet.japanmedai.com/qa/cat-fip-treatment-lab-monitoring/) — 多宠与传染
+- [猫杯状病毒检测阳性，和当前症状有什么关系？](https://pet.japanmedai.com/qa/cat-calicivirus-positive-symptoms/) — 多宠与传染
+- [猫鼻支症状反复，家庭照护需要问清哪些边界？](https://pet.japanmedai.com/qa/cat-uri-recurrent-home-care/) — 多宠与传染
+- [猫被怀疑猫鼻支，一次打喷嚏就能判断吗？](https://pet.japanmedai.com/qa/cat-suspected-uri-one-sneeze/) — 多宠与传染
+- [家人喂宠物意见不同，怎样统一食物和用药记录？](https://pet.japanmedai.com/qa/family-unify-pet-food-medication-log/) — 多宠与传染
+- [宠物餐具能和人的碗一起洗吗，怎样制定家庭清洁规则？](https://pet.japanmedai.com/qa/pet-bowls-household-cleaning-rules/) — 多宠与传染
+- [清理猫砂的人手上有破口，应该注意哪些卫生措施？](https://pet.japanmedai.com/qa/litter-cleaning-hand-wound-hygiene/) — 多宠与传染
+- [宠物舔了人的伤口，应该怎样处理和求助？](https://pet.japanmedai.com/qa/pet-licked-human-wound/) — 多宠与传染
+- [家人怀孕后，要把猫送走吗，哪些问题应向医生核实？](https://pet.japanmedai.com/qa/pregnancy-keep-cat-questions-for-doctor/) — 多宠与传染
+- [家里有人免疫力低，养宠卫生要向医生问什么？](https://pet.japanmedai.com/qa/immunocompromised-family-pet-hygiene/) — 多宠与传染
+- [孩子被宠物抓伤，人的就医和宠物观察如何分别处理？](https://pet.japanmedai.com/qa/child-scratched-by-pet-care/) — 多宠与传染
+- [一只狗有传染病嫌疑，家中物品怎样分开用？](https://pet.japanmedai.com/qa/dog-suspected-infection-separate-items/) — 多宠与传染
+- [猫之间打架后，毛下面的小伤口怎样发现？](https://pet.japanmedai.com/qa/cats-fight-hidden-small-wounds/) — 多宠与传染
+- [家里一只宠物住院回来，其他宠物不认它了怎么办？](https://pet.japanmedai.com/qa/pet-back-from-hospital-housemates-reject/) — 多宠与传染
+- [一只猫吃处方粮，另一只偷吃，怎么安排饭点？](https://pet.japanmedai.com/qa/multi-cat-prescription-diet-feeding/) — 多宠与传染
+- [家里新来一只猫，原住民需要重新体检吗？](https://pet.japanmedai.com/qa/new-cat-resident-cat-checkup/) — 多宠与传染
+- [猫突然攻击另一只猫，为什么先考虑健康变化？](https://pet.japanmedai.com/qa/cat-suddenly-attacks-housemate-health/) — 多宠与传染
+- [领养猫检测结果未知，怎样安排和原住猫见面？](https://pet.japanmedai.com/qa/adopted-cat-unknown-felv-fiv-introduction/) — 多宠与传染
+
+#### 高龄宠物（19篇）
+- [带老狗长途旅行，怎样评估是否值得折腾？](https://pet.japanmedai.com/qa/senior-dog-long-trip-assessment/) — 高龄宠物
+- [照顾高龄宠物，家人之间怎样分工才不容易漏事？](https://pet.japanmedai.com/qa/senior-pet-family-care-roles/) — 高龄宠物
+- [宠物老了以后，怎样判断一天过得舒不舒服？](https://pet.japanmedai.com/qa/senior-pet-daily-comfort-check/) — 高龄宠物
+- [老狗做检查需要镇静，年龄是唯一考虑吗？](https://pet.japanmedai.com/qa/senior-dog-sedation-age-not-only-factor/) — 高龄宠物
+- [老狗走不了长路，还能怎样获得活动和陪伴？](https://pet.japanmedai.com/qa/senior-dog-short-walks-enrichment/) — 高龄宠物
+- [老狗失禁，怎样清洁又不让皮肤受刺激？](https://pet.japanmedai.com/qa/senior-dog-incontinence-skin-care/) — 高龄宠物
+- [老狗突然脾气变差，可能与疼痛有关吗？](https://pet.japanmedai.com/qa/senior-dog-grumpy-pain-check/) — 高龄宠物
+- [老狗听不见呼唤，怎么改变沟通方式？](https://pet.japanmedai.com/qa/senior-dog-hearing-loss-communication/) — 高龄宠物
+- [老狗晚上来回走、白天睡，怎样记录规律？](https://pet.japanmedai.com/qa/senior-dog-night-pacing-sleep-log/) — 高龄宠物
+- [老狗在熟悉的家里迷路，需要查认知问题吗？](https://pet.japanmedai.com/qa/senior-dog-lost-at-home-cognitive-check/) — 高龄宠物
+- [老猫吃药太多，能请医生一起核对全部药单吗？](https://pet.japanmedai.com/qa/senior-cat-medication-list-review/) — 高龄宠物
+- [老猫有多种病，怎样和医生确定护理优先级？](https://pet.japanmedai.com/qa/senior-cat-multiple-conditions-care-priorities/) — 高龄宠物
+- [老猫不愿进猫包，复诊怎么减少压力？](https://pet.japanmedai.com/qa/senior-cat-carrier-stress-vet-visits/) — 高龄宠物
+- [老猫体重慢慢掉，每月称重能发现什么？](https://pet.japanmedai.com/qa/senior-cat-monthly-weighing-weight-loss/) — 高龄宠物
+- [老猫突然变得特别黏人，值得记下来吗？](https://pet.japanmedai.com/qa/senior-cat-suddenly-clingy/) — 高龄宠物
+- [老猫睡得多，怎样观察它有没有疼痛？](https://pet.japanmedai.com/qa/senior-cat-sleeping-more-pain-check/) — 高龄宠物
+- [老猫不再梳毛，主人应该先查什么？](https://pet.japanmedai.com/qa/senior-cat-stopped-grooming-check/) — 高龄宠物
+- [猫多大算老年，照顾重点什么时候开始变？](https://pet.japanmedai.com/qa/cat-senior-age-care-changes/) — 高龄宠物
+- [室内老猫体检，为什么不能只看吃得好不好？](https://pet.japanmedai.com/qa/indoor-senior-cat-checkup-beyond-appetite/) — 高龄宠物
+
+#### 沟通与繁殖（18篇）
+- [宠物产后不肯照顾幼崽，主人怎么及时求助？](https://pet.japanmedai.com/qa/mother-rejects-newborns-when-to-get-help/) — 沟通与繁殖
+- [母狗生产前，需要提前保存哪些医院信息？](https://pet.japanmedai.com/qa/dog-prewhelping-hospital-info-prep/) — 沟通与繁殖
+- [狗意外交配后，应该尽快咨询什么？](https://pet.japanmedai.com/qa/dog-accidental-mating-what-to-ask/) — 沟通与繁殖
+- [狗假孕时抱着玩具不放，需要看医生吗？](https://pet.japanmedai.com/qa/dog-false-pregnancy-guarding-toys/) — 沟通与繁殖
+- [狗绝育后食量和活动怎么重新记录？](https://pet.japanmedai.com/qa/dog-after-neuter-food-activity-log/) — 沟通与繁殖
+- [公狗只有一颗睾丸摸得到，需要检查吗？](https://pet.japanmedai.com/qa/dog-one-testicle-cryptorchid-check/) — 沟通与繁殖
+- [母狗发情时怎样安排外出和家中卫生？](https://pet.japanmedai.com/qa/dog-in-heat-walks-and-home-hygiene/) — 沟通与繁殖
+- [狗要不要绝育，应该结合哪些个体情况？](https://pet.japanmedai.com/qa/dog-spay-neuter-individual-decision/) — 沟通与繁殖
+- [猫生产时长时间没有进展，什么时候联系急诊？](https://pet.japanmedai.com/qa/cat-labor-no-progress-emergency/) — 沟通与繁殖
+- [猫疑似怀孕，为什么不应只凭肚子大小判断？](https://pet.japanmedai.com/qa/cat-suspected-pregnancy-belly-not-enough/) — 沟通与繁殖
+- [猫绝育后性格变了，怎样区分恢复期和其他问题？](https://pet.japanmedai.com/qa/cat-personality-change-after-spay-neuter/) — 沟通与繁殖
+- [猫绝育后多久能和另一只猫恢复打闹？](https://pet.japanmedai.com/qa/cat-play-fighting-after-spay-when/) — 沟通与繁殖
+- [母猫绝育伤口旁有硬块，怎样记录变化？](https://pet.japanmedai.com/qa/cat-spay-incision-lump-record/) — 沟通与繁殖
+- [猫绝育后不肯戴头套，有什么可以和医生讨论的选择？](https://pet.japanmedai.com/qa/cat-refuses-cone-after-spay-options/) — 沟通与繁殖
+- [猫绝育前检查正常，就代表没有麻醉风险吗？](https://pet.japanmedai.com/qa/cat-normal-preop-tests-anesthesia-risk/) — 沟通与繁殖
+- [公猫绝育后还做骑跨动作，是手术没做好吗？](https://pet.japanmedai.com/qa/male-cat-mounting-after-neuter/) — 沟通与繁殖
+- [母猫刚发过情，手术时间怎么安排？](https://pet.japanmedai.com/qa/female-cat-recent-heat-spay-timing/) — 沟通与繁殖
+- [猫发情一直叫，绝育前该和医生讨论什么？](https://pet.japanmedai.com/qa/cat-in-heat-yowling-before-spay/) — 沟通与繁殖
+
+#### 眼科（15篇）
+- [小猫眼睛被分泌物粘住，能自己硬掰开吗？](https://pet.japanmedai.com/qa/kitten-eyes-stuck-shut-discharge/) — 眼科
+- [给宠物擦泪痕，怎样避免刺激眼周皮肤？](https://pet.japanmedai.com/qa/pet-tear-stain-cleaning-gentle/) — 眼科
+- [狗做完眼睛手术，头套什么时候能摘？](https://pet.japanmedai.com/qa/dog-eye-surgery-cone-when-remove/) — 眼科
+- [狗用两种眼药，间隔和顺序怎么问清楚？](https://pet.japanmedai.com/qa/dog-two-eye-meds-order-interval/) — 眼科
+- [狗眼角长了红色肉球，可以等它缩回去吗？](https://pet.japanmedai.com/qa/dog-cherry-eye-dont-wait/) — 眼科
+- [狗白内障和年老眼睛发灰，怎么区分？](https://pet.japanmedai.com/qa/dog-cataract-vs-aging-gray-eyes/) — 眼科
+- [狗眼屎发黄发绿，要带它检查吗？](https://pet.japanmedai.com/qa/dog-yellow-green-eye-discharge-check/) — 眼科
+- [狗泪痕越来越重，换粮前要排查什么？](https://pet.japanmedai.com/qa/dog-tear-stains-check-before-food-change/) — 眼科
+- [老猫总撞东西，可能是视力变差了吗？](https://pet.japanmedai.com/qa/senior-cat-bumping-into-things-vision/) — 眼科
+- [猫眼睛总红，为什么医生先检查角膜？](https://pet.japanmedai.com/qa/cat-red-eye-why-cornea-check-first/) — 眼科
+- [猫滴眼药时挣扎，怎样避免瓶口碰到眼睛？](https://pet.japanmedai.com/qa/cat-eye-drops-struggle-bottle-tip/) — 眼科
+- [猫眼角出现一层白膜，主人怎么描述给医生？](https://pet.japanmedai.com/qa/cat-third-eyelid-showing-describe/) — 眼科
+- [猫眼睛流清水，是灰尘刺激还是别的问题？](https://pet.japanmedai.com/qa/cat-watery-eye-irritation-or-more/) — 眼科
+- [猫眼屎突然变多，什么情况不该只擦一擦？](https://pet.japanmedai.com/qa/cat-sudden-more-eye-discharge-not-just-wipe/) — 眼科
+- [狗总眯眼流泪，是眼睛疼痛的表现吗？](https://pet.japanmedai.com/qa/dog-squinting-tearing-eye-pain/) — 眼科
+
+#### 神经与急症（15篇）
+- [宠物长期吃抗癫痫药，复查要关注什么？](https://pet.japanmedai.com/qa/pet-long-term-antiepileptic-rechecks/) — 神经与急症
+- [宠物疑似脑部疾病，第二意见需要哪些原始资料？](https://pet.japanmedai.com/qa/pet-brain-disease-second-opinion-records/) — 神经与急症
+- [宠物做磁共振前，主人要了解哪些准备？](https://pet.japanmedai.com/qa/pet-mri-preparation-what-to-know/) — 神经与急症
+- [猫神经症状时好时坏，症状日记要记什么？](https://pet.japanmedai.com/qa/cat-intermittent-neuro-symptoms-diary/) — 神经与急症
+- [猫走路像喝醉，主人要回想哪些接触史？](https://pet.japanmedai.com/qa/cat-walking-drunk-exposure-history/) — 神经与急症
+- [猫皮肤抽动、疯狂舔背，需要排查哪些方向？](https://pet.japanmedai.com/qa/cat-skin-twitching-licking-back-causes/) — 神经与急症
+- [猫抽搐后躲起来，怎么安排安静安全的空间？](https://pet.japanmedai.com/qa/cat-after-seizure-quiet-safe-space/) — 神经与急症
+- [猫身体突然一阵抖动，怎样记录发作过程？](https://pet.japanmedai.com/qa/cat-sudden-body-shaking-episode-log/) — 神经与急症
+- [狗神经检查正常，为什么还可能建议进一步影像检查？](https://pet.japanmedai.com/qa/dog-normal-neuro-exam-why-imaging/) — 神经与急症
+- [狗总追尾巴转圈，是习惯还是需要检查？](https://pet.japanmedai.com/qa/dog-tail-chasing-habit-or-check/) — 神经与急症
+- [狗癫痫药吃了以后犯困，能自行减量吗？](https://pet.japanmedai.com/qa/dog-antiepileptic-sleepy-no-self-reduce/) — 神经与急症
+- [狗突然拖着后腿走，搬动时应该注意什么？](https://pet.japanmedai.com/qa/dog-dragging-hind-legs-safe-transport/) — 神经与急症
+- [狗歪头转圈、站不稳，能当成耳朵问题吗？](https://pet.japanmedai.com/qa/dog-head-tilt-circling-not-just-ear/) — 神经与急症
+- [狗睡觉抖腿，怎样和真正的抽搐区别开？](https://pet.japanmedai.com/qa/dog-sleep-twitching-vs-seizure/) — 神经与急症
+- [狗连续几次发作，去急诊前要告诉医院什么？](https://pet.japanmedai.com/qa/dog-cluster-seizures-what-to-tell-er/) — 神经与急症
+
+#### 疫苗与寄生虫（14篇）
+- [狗去不同城市生活，驱虫计划要重新评估吗？](https://pet.japanmedai.com/qa/dog-moving-city-parasite-plan-review/) — 疫苗与寄生虫
+- [狗洗澡和滴驱虫药的时间，按什么安排？](https://pet.japanmedai.com/qa/dog-bath-and-spot-on-timing/) — 疫苗与寄生虫
+- [狗体重跨过药品规格界线，怎么向医生确认用量？](https://pet.japanmedai.com/qa/dog-weight-crosses-product-size/) — 疫苗与寄生虫
+- [狗驱虫后拉出虫子，需要复查吗？](https://pet.japanmedai.com/qa/dog-worms-passed-after-deworming/) — 疫苗与寄生虫
+- [狗体内外驱虫合一，就覆盖所有寄生虫了吗？](https://pet.japanmedai.com/qa/dog-combo-dewormer-coverage-limits/) — 疫苗与寄生虫
+- [狗出门只走小区，也要评估寄生虫风险吗？](https://pet.japanmedai.com/qa/dog-neighborhood-walks-parasite-risk/) — 疫苗与寄生虫
+- [狗摘掉蜱虫后，后续需要关注哪些变化？](https://pet.japanmedai.com/qa/dog-after-tick-removal-watch/) — 疫苗与寄生虫
+- [狗身上发现蜱虫，能直接徒手扯掉吗？](https://pet.japanmedai.com/qa/dog-tick-removal-no-bare-hands/) — 疫苗与寄生虫
+- [猫怀孕或哺乳期，驱虫前要确认什么？](https://pet.japanmedai.com/qa/pregnant-nursing-cat-deworming-check/) — 疫苗与寄生虫
+- [猫驱虫时间忘了，能不能为了保险再用一次？](https://pet.japanmedai.com/qa/cat-dewormer-date-forgotten-no-repeat/) — 疫苗与寄生虫
+- [小奶猫身上有跳蚤，为什么不能照成年猫用药？](https://pet.japanmedai.com/qa/kitten-fleas-not-adult-cat-product/) — 疫苗与寄生虫
+- [猫滴驱虫药后毛湿了一片，要重新滴吗？](https://pet.japanmedai.com/qa/cat-spot-on-wet-fur-no-reapply/) — 疫苗与寄生虫
+- [猫驱虫后还在挠，是药没效果吗？](https://pet.japanmedai.com/qa/cat-still-scratching-after-flea-treatment/) — 疫苗与寄生虫
+- [猫身上有黑色小颗粒，怎么检查是不是跳蚤相关？](https://pet.japanmedai.com/qa/cat-black-specks-flea-dirt-check/) — 疫苗与寄生虫
+
+#### 急症与意外（14篇）
+- [家里应该提前保存哪些宠物急诊联系方式？](https://pet.japanmedai.com/qa/pet-emergency-contacts-to-save/) — 急症与意外
+- [宠物误食后，可以自行催吐吗？](https://pet.japanmedai.com/qa/pet-ingestion-no-home-vomiting/) — 急症与意外
+- [狗被车擦碰后走路正常，还要检查吗？](https://pet.japanmedai.com/qa/dog-hit-by-car-walking-normal-check/) — 急症与意外
+- [狗爪子被玻璃划破，怎样避免继续踩地受伤？](https://pet.japanmedai.com/qa/dog-paw-cut-glass-first-aid/) — 急症与意外
+- [狗卡住异物，主人不熟悉急救时该怎么求助？](https://pet.japanmedai.com/qa/dog-choking-how-to-get-help/) — 急症与意外
+- [狗误吃老鼠药，去医院要带什么线索？](https://pet.japanmedai.com/qa/dog-rodenticide-what-to-bring/) — 急症与意外
+- [狗吃了巧克力，医院为什么问重量和种类？](https://pet.japanmedai.com/qa/dog-chocolate-why-weight-and-type/) — 急症与意外
+- [家里猫突然瘫软，去医院前怎样快速说明情况？](https://pet.japanmedai.com/qa/cat-sudden-collapse-what-to-tell-vet/) — 急症与意外
+- [猫被另一只动物咬伤，伤口小就不用看吗？](https://pet.japanmedai.com/qa/cat-small-bite-wound-check/) — 急症与意外
+- [猫被热水烫到，能随便涂药膏吗？](https://pet.japanmedai.com/qa/cat-scald-burn-no-random-ointment/) — 急症与意外
+- [猫舔了家用清洁剂，给医院提供什么信息？](https://pet.japanmedai.com/qa/cat-licked-household-cleaner-info/) — 急症与意外
+- [猫咬到电线后看着没事，还要观察什么？](https://pet.japanmedai.com/qa/cat-chewed-electric-cord-watch/) — 急症与意外
+- [猫被门夹到尾巴，怎样判断需要就医？](https://pet.japanmedai.com/qa/cat-tail-caught-in-door-when-to-go/) — 急症与意外
+- [猫从窗户跌落后还能跑，为什么也要联系医院？](https://pet.japanmedai.com/qa/cat-fell-from-window-still-running/) — 急症与意外
+
+#### 皮肤与过敏（14篇）
+- [狗鼻子长期结痂，能直接抹人的护肤品吗？](https://pet.japanmedai.com/qa/dog-crusty-nose-no-human-skincare/) — 皮肤与过敏
+- [家人对宠物过敏，怎样兼顾人的就医和宠物照护？](https://pet.japanmedai.com/qa/family-member-pet-allergy-balance/) — 皮肤与过敏
+- [宠物过敏护理中，洗护和用药怎么配合？](https://pet.japanmedai.com/qa/pet-allergy-bathing-and-meds-coordination/) — 皮肤与过敏
+- [猫皮肤敏感，多猫家庭如何避免误吃别人的食物？](https://pet.japanmedai.com/qa/sensitive-skin-cat-multi-cat-food-separation/) — 皮肤与过敏
+- [猫止痒后又复发，复诊该带哪些前后照片？](https://pet.japanmedai.com/qa/cat-itch-relapse-before-after-photos/) — 皮肤与过敏
+- [猫对跳蚤过敏，没看到跳蚤也需要评估吗？](https://pet.japanmedai.com/qa/flea-allergic-cat-no-fleas-seen/) — 皮肤与过敏
+- [猫换清洁剂后抓挠增多，怎样排查生活环境？](https://pet.japanmedai.com/qa/cat-new-cleaner-more-scratching-check/) — 皮肤与过敏
+- [猫身上摸到很多小痂，为什么不应只涂药？](https://pet.japanmedai.com/qa/cat-many-small-scabs-not-just-ointment/) — 皮肤与过敏
+- [狗反复过敏，长期护理预算怎么和医生讨论？](https://pet.japanmedai.com/qa/dog-recurring-allergy-long-term-budget/) — 皮肤与过敏
+- [狗一洗澡就更痒，带哪份产品信息去看病？](https://pet.japanmedai.com/qa/dog-itchier-after-bath-product-info/) — 皮肤与过敏
+- [狗戴上头套还拼命蹭痒，需要联系医生调整吗？](https://pet.japanmedai.com/qa/dog-cone-still-rubbing-itch-adjust/) — 皮肤与过敏
+- [狗半夜痒得睡不着，怎样告诉医生严重程度？](https://pet.japanmedai.com/qa/dog-itchy-at-night-severity-report/) — 皮肤与过敏
+- [狗剃毛后总挠，怎样区分刺激和原有皮肤病？](https://pet.japanmedai.com/qa/dog-scratching-after-shave-irritation-or-skin/) — 皮肤与过敏
+- [狗肚皮起红点，拍照记录要注意什么？](https://pet.japanmedai.com/qa/dog-belly-red-spots-photo-tips/) — 皮肤与过敏
+
+#### 内分泌与代谢（13篇）
+- [家里老人总给宠物加餐，怎么制定大家都能遵守的计划？](https://pet.japanmedai.com/qa/elderly-family-extra-feeding-plan/) — 内分泌与代谢
+- [给宠物减肥，怎样避免只盯体重数字？](https://pet.japanmedai.com/qa/pet-weight-loss-beyond-the-scale/) — 内分泌与代谢
+- [糖尿病狗可以吃水果奖励吗，先问清什么？](https://pet.japanmedai.com/qa/diabetic-dog-fruit-treats-ask-first/) — 内分泌与代谢
+- [狗打胰岛素的时间碰上出差，怎么安排照护？](https://pet.japanmedai.com/qa/dog-insulin-schedule-owner-travel/) — 内分泌与代谢
+- [狗突然喝水多又吃得多，需要查糖尿病吗？](https://pet.japanmedai.com/qa/dog-drinking-eating-more-diabetes-check/) — 内分泌与代谢
+- [狗长胖后懒得动，是肥胖还是疾病？](https://pet.japanmedai.com/qa/dog-overweight-lazy-obesity-or-disease/) — 内分泌与代谢
+- [狗肚子越来越大、毛越来越稀，需要验什么？](https://pet.japanmedai.com/qa/dog-pot-belly-thinning-coat-tests/) — 内分泌与代谢
+- [老猫查出甲状腺问题，治疗前需要比较什么？](https://pet.japanmedai.com/qa/senior-cat-hyperthyroid-treatment-compare/) — 内分泌与代谢
+- [糖尿病猫血糖变好了，就能自行停针吗？](https://pet.japanmedai.com/qa/diabetic-cat-better-no-self-stop-insulin/) — 内分泌与代谢
+- [给猫测血糖总失败，复诊可以要求再示范吗？](https://pet.japanmedai.com/qa/cat-home-glucose-testing-ask-demo/) — 内分泌与代谢
+- [猫没吃饭，原定的胰岛素怎么向医生确认？](https://pet.japanmedai.com/qa/cat-not-eating-insulin-dose-ask-vet/) — 内分泌与代谢
+- [猫减肥时总讨食，家人怎么统一喂食？](https://pet.japanmedai.com/qa/cat-diet-begging-family-feeding-rules/) — 内分泌与代谢
+- [猫看起来圆滚滚，怎样判断是真胖还是毛多？](https://pet.japanmedai.com/qa/cat-round-fat-or-fluffy-check/) — 内分泌与代谢
+
+#### 皮肤与耳科（13篇）
+- [狗双耳用药不同，家里如何避免滴错？](https://pet.japanmedai.com/qa/dog-two-ears-different-meds-no-mixup/) — 皮肤与耳科
+- [狗跑完草地后突然不停甩头，要告诉医生什么？](https://pet.japanmedai.com/qa/dog-head-shaking-after-grass-run/) — 皮肤与耳科
+- [狗滴耳药后看起来好了，疗程和复查怎么确认？](https://pet.japanmedai.com/qa/dog-ear-drops-looks-better-course-recheck/) — 皮肤与耳科
+- [狗耳道里有很多分泌物，棉签能伸进去擦吗？](https://pet.japanmedai.com/qa/dog-ear-discharge-no-cotton-swab-deep/) — 皮肤与耳科
+- [垂耳狗需要天天掏耳朵吗？日常护理建议](https://pet.japanmedai.com/qa/floppy-ear-dog-daily-ear-care/) — 皮肤与耳科
+- [狗洗澡后一直甩头，什么时候找医生？](https://pet.japanmedai.com/qa/dog-head-shaking-after-bath-when-vet/) — 皮肤与耳科
+- [猫听力好像下降了，在家怎么观察？](https://pet.japanmedai.com/qa/cat-hearing-loss-home-observation/) — 皮肤与耳科
+- [猫做耳道检查前，需要先把耳朵洗干净吗？](https://pet.japanmedai.com/qa/cat-ear-exam-dont-clean-first/) — 皮肤与耳科
+- [猫滴耳药很抗拒，怎样向医生学操作？](https://pet.japanmedai.com/qa/cat-ear-drops-resist-learn-technique/) — 皮肤与耳科
+- [猫耳朵看着干净，却总甩头，要检查吗？](https://pet.japanmedai.com/qa/cat-clean-ears-but-head-shaking/) — 皮肤与耳科
+- [猫挠耳朵抓出了血，先怎么避免继续抓伤？](https://pet.japanmedai.com/qa/cat-scratched-ears-bleeding-prevent/) — 皮肤与耳科
+- [狗耳朵红肿时，还能继续拔耳毛吗？](https://pet.japanmedai.com/qa/dog-red-swollen-ear-no-hair-plucking/) — 皮肤与耳科
+- [两只猫共用洗耳液，瓶口卫生怎么管理？](https://pet.japanmedai.com/qa/two-cats-shared-ear-cleaner-hygiene/) — 皮肤与耳科
+
+#### 出行与行为（12篇）
+- [寄养方说宠物没吃饭，主人应该进一步追问什么？](https://pet.japanmedai.com/qa/boarding-pet-not-eating-follow-up/) — 出行与行为
+- [宠物长途运输报价差很多，健康照护安排怎么比较？](https://pet.japanmedai.com/qa/pet-transport-quotes-health-care-compare/) — 出行与行为
+- [狗走丢找回来后，先做哪些健康检查？](https://pet.japanmedai.com/qa/lost-dog-found-health-check/) — 出行与行为
+- [狗坐飞机前，能自己喂镇静药吗？](https://pet.japanmedai.com/qa/dog-flying-self-sedation-risk/) — 出行与行为
+- [狗旅行中水土不服，哪些症状需要当地就医？](https://pet.japanmedai.com/qa/dog-travel-upset-local-vet-signs/) — 出行与行为
+- [狗住过寄养店后不愿再去，主人应该问什么？](https://pet.japanmedai.com/qa/dog-reluctant-boarding-again-questions/) — 出行与行为
+- [狗第一次寄养，交接时应说明哪些行为和病史？](https://pet.japanmedai.com/qa/dog-first-boarding-handover-notes/) — 出行与行为
+- [主人出差时，如何确认代养人真的记录了猫的进食？](https://pet.japanmedai.com/qa/pet-sitter-cat-feeding-record-check/) — 出行与行为
+- [多猫家庭搬家，如何避免一到新家就打架？](https://pet.japanmedai.com/qa/multi-cat-move-avoid-fighting/) — 出行与行为
+- [猫长途乘车时尿湿猫包，应该先做什么？](https://pet.japanmedai.com/qa/cat-urinated-in-carrier-long-trip/) — 出行与行为
+- [猫搬家后躲了很久，怎样布置最初的房间？](https://pet.japanmedai.com/qa/cat-after-move-first-room-setup/) — 出行与行为
+- [狗去寄养前，疫苗和健康证明要提前问什么？](https://pet.japanmedai.com/qa/dog-boarding-vaccine-health-certificate/) — 出行与行为
+
+#### 用药与检查（11篇）
+- [宠物长期用药花费高，能否和医生讨论替代方案？](https://pet.japanmedai.com/qa/long-term-medication-cost-alternatives/) — 用药与检查
+- [日本宠物药和国内药名字不同，怎样核对是不是同一成分？](https://pet.japanmedai.com/qa/japan-pet-drug-names-same-ingredient/) — 用药与检查
+- [宠物鱼油会不会影响现有治疗，用前怎样确认？](https://pet.japanmedai.com/qa/pet-fish-oil-current-treatment-check/) — 用药与检查
+- [宠物用激素后喝水变多，要反馈哪些变化？](https://pet.japanmedai.com/qa/steroid-increased-thirst-report/) — 用药与检查
+- [狗把药挑出来，藏进食物前先问什么？](https://pet.japanmedai.com/qa/dog-spits-out-pills-hide-in-food/) — 用药与检查
+- [猫连续几天喂药失败，可以和医生讨论其他剂型吗？](https://pet.japanmedai.com/qa/cat-pilling-fails-ask-other-forms/) — 用药与检查
+- [猫药丸卡在嘴里不吞，怎样向医院学正确喂法？](https://pet.japanmedai.com/qa/cat-pill-stuck-mouth-learn-method/) — 用药与检查
+- [猫吃药后不再碰最爱的食物，怎么办？](https://pet.japanmedai.com/qa/cat-avoids-favorite-food-after-meds/) — 用药与检查
+- [猫药片吐出来了，怎样确认有没有吃进去？](https://pet.japanmedai.com/qa/cat-spat-pill-confirm-swallowed/) — 用药与检查
+- [宠物出院药有好几袋，如何核对名称和时间？](https://pet.japanmedai.com/qa/discharge-multiple-meds-verify/) — 用药与检查
+- [多宠家庭怎样避免把猫狗驱虫药拿错？](https://pet.japanmedai.com/qa/multi-pet-dog-cat-parasite-meds-mixup/) — 用药与检查
+
+#### 运动与康复（11篇）
+- [狗用止痛药后能跑了，活动量可以马上恢复吗？](https://pet.japanmedai.com/qa/dog-pain-relief-running-activity-pace/) — 运动与康复
+- [狗术后复健费用有限，哪些居家配合最值得学？](https://pet.japanmedai.com/qa/dog-post-surgery-rehab-home-priorities/) — 运动与康复
+- [狗关节痛时还能游泳吗，要先确认什么？](https://pet.japanmedai.com/qa/dog-joint-pain-swimming-check-first/) — 运动与康复
+- [大型犬髋关节不好，日常地面怎么布置？](https://pet.japanmedai.com/qa/large-dog-hip-problem-floor-setup/) — 运动与康复
+- [小型犬膝盖问题，一定要手术吗？](https://pet.japanmedai.com/qa/small-dog-patella-surgery-or-not/) — 运动与康复
+- [狗走着走着抬起一条后腿，要拍哪种视频？](https://pet.japanmedai.com/qa/dog-hind-leg-lift-what-video/) — 运动与康复
+- [猫做康复训练，哪些动作不该自己照视频学？](https://pet.japanmedai.com/qa/cat-rehab-moves-not-from-videos/) — 运动与康复
+- [猫骨折手术后，笼养空间怎么向医生确认？](https://pet.japanmedai.com/qa/cat-fracture-surgery-cage-rest-setup/) — 运动与康复
+- [猫被抱起来就生气，可能与身体疼痛有关吗？](https://pet.japanmedai.com/qa/cat-angry-when-picked-up-pain-check/) — 运动与康复
+- [折耳猫行动变慢，哪些观察值得带给医生？](https://pet.japanmedai.com/qa/scottish-fold-slowing-what-to-observe/) — 运动与康复
+- [猫下楼梯犹豫，家里能做哪些环境调整？](https://pet.japanmedai.com/qa/cat-hesitates-on-stairs-home-changes/) — 运动与康复
+
+#### 口腔与牙齿（11篇）
+- [宠物牙科报价差很多，怎样比较包含的项目？](https://pet.japanmedai.com/qa/pet-dental-quotes-compare-items/) — 口腔与牙齿
+- [狗洗完牙后几天不爱吃，需要联系医院吗？](https://pet.japanmedai.com/qa/dog-poor-appetite-days-after-dental/) — 口腔与牙齿
+- [狗洗牙前的检查有哪些作用？](https://pet.japanmedai.com/qa/dog-pre-dental-tests-purpose/) — 口腔与牙齿
+- [小狗乳牙没掉、新牙长出来了，要检查吗？](https://pet.japanmedai.com/qa/puppy-retained-baby-teeth-check/) — 口腔与牙齿
+- [狗牙结石很多，靠洁牙零食能去掉吗？](https://pet.japanmedai.com/qa/dog-tartar-dental-chews-limits/) — 口腔与牙齿
+- [狗嘴巴很臭，是年纪大了的正常现象吗？](https://pet.japanmedai.com/qa/dog-bad-breath-not-just-aging/) — 口腔与牙齿
+- [猫嘴边有血迹，看病前先记录什么？](https://pet.japanmedai.com/qa/cat-blood-around-mouth-record-first/) — 口腔与牙齿
+- [猫吃东西时偏着头，需要拍视频吗？](https://pet.japanmedai.com/qa/cat-tilts-head-while-eating-video/) — 口腔与牙齿
+- [猫口炎反复，主人怎样理解不同治疗选择？](https://pet.japanmedai.com/qa/cat-stomatitis-treatment-options-explained/) — 口腔与牙齿
+- [猫牙龈红了一圈，要等牙结石多了再洗牙吗？](https://pet.japanmedai.com/qa/cat-red-gumline-dont-wait-for-tartar/) — 口腔与牙齿
+- [猫嘴巴碰一下就躲，怎么安全地带它检查？](https://pet.japanmedai.com/qa/cat-flinches-mouth-touch-safe-exam/) — 口腔与牙齿
+
+#### 肾病（11篇）
+- [肾病狗突然精神差，就诊前要记录什么？](https://pet.japanmedai.com/qa/ckd-dog-sudden-lethargy-visit-notes/) — 肾病
+- [肾病狗长期在家补液，哪些异常要留意？](https://pet.japanmedai.com/qa/ckd-dog-home-fluids-warning-signs/) — 肾病
+- [肾病狗体重下降，可能是什么原因？](https://pet.japanmedai.com/qa/ckd-dog-weight-loss-causes/) — 肾病
+- [肾病狗驱虫和用药，怎样和医生核对？](https://pet.japanmedai.com/qa/ckd-dog-deworming-medication-check/) — 肾病
+- [肾病狗外出时，饮水要怎样准备？](https://pet.japanmedai.com/qa/ckd-dog-outings-water-prep/) — 肾病
+- [肾病猫的生活质量，怎样做好舒适照护？](https://pet.japanmedai.com/qa/ckd-cat-quality-of-life-comfort-care/) — 肾病
+- [肾病猫在家护理，记录哪些内容最有用？](https://pet.japanmedai.com/qa/ckd-cat-home-care-log/) — 肾病
+- [猫肾病指标好转了，治疗可以怎样调整？](https://pet.japanmedai.com/qa/ckd-cat-values-improved-keep-managing/) — 肾病
+- [肾病猫可以吃猫条吗，怎样选择？](https://pet.japanmedai.com/qa/ckd-cat-lickable-treats-choosing/) — 肾病
+- [肾病猫吃处方粮后便秘，怎样调整？](https://pet.japanmedai.com/qa/ckd-cat-constipation-on-renal-diet/) — 肾病
+- [肾病猫喝很多水，为什么仍然会缺水？](https://pet.japanmedai.com/qa/ckd-cat-drinks-a-lot-still-dehydrated/) — 肾病
+
+#### 皮肤与被毛（9篇）
+- [狗露营回来身上有小包，怎样排查虫咬和异物？](https://pet.japanmedai.com/qa/dog-camping-bumps-insect-foreign-body/) — 皮肤与被毛
+- [狗毛发干枯，买营养膏前先看什么？](https://pet.japanmedai.com/qa/dog-dull-dry-coat-before-supplements/) — 皮肤与被毛
+- [狗洗澡后掉毛更多，是洗护产品不合适吗？](https://pet.japanmedai.com/qa/dog-more-shedding-after-bath-products/) — 皮肤与被毛
+- [狗换季满屋掉毛，怎样梳理更省事？](https://pet.japanmedai.com/qa/dog-seasonal-shedding-easier-brushing/) — 皮肤与被毛
+- [狗皮肤变黑变厚，不能只按脏了处理吗？](https://pet.japanmedai.com/qa/dog-skin-darker-thicker-not-dirt/) — 皮肤与被毛
+- [狗毛色变淡，是营养问题就能解释吗？](https://pet.japanmedai.com/qa/dog-coat-color-fading-not-just-nutrition/) — 皮肤与被毛
+- [狗身上突然秃了一块，需要先做哪些检查？](https://pet.japanmedai.com/qa/dog-sudden-bald-patch-first-tests/) — 皮肤与被毛
+- [猫剃毛后迟迟不长，复诊要告诉医生什么？](https://pet.japanmedai.com/qa/cat-shaved-fur-slow-regrowth-recheck/) — 皮肤与被毛
+- [猫毛打结贴着皮肤，自己用剪刀剪安全吗？](https://pet.japanmedai.com/qa/cat-mats-near-skin-no-scissors/) — 皮肤与被毛
+
+#### 泌尿（7篇）
+- [狗排尿异常，饮水和排尿怎样记录？](https://pet.japanmedai.com/qa/dog-urination-changes-water-log/) — 泌尿
+- [狗术后排尿困难，什么时候要求助？](https://pet.japanmedai.com/qa/dog-post-surgery-urination-trouble-help/) — 泌尿
+- [公狗频繁舔生殖部位，需要检查什么？](https://pet.japanmedai.com/qa/male-dog-frequent-genital-licking-check/) — 泌尿
+- [狗尿垫上的颜色不对，什么时候要就诊？](https://pet.japanmedai.com/qa/dog-pee-pad-unusual-color-visit/) — 泌尿
+- [狗有膀胱结石，怎样判断处理方式？](https://pet.japanmedai.com/qa/dog-bladder-stones-treatment-options/) — 泌尿
+- [狗排尿时疼痛，需要做哪些检查？](https://pet.japanmedai.com/qa/dog-painful-urination-tests/) — 泌尿
+- [狗的尿味变重了，需要检查吗？](https://pet.japanmedai.com/qa/dog-stronger-urine-smell-check/) — 泌尿
+
+#### 术后与康复（6篇）
+- [宠物术后便秘，哪些药物和进食信息要反馈？](https://pet.japanmedai.com/qa/post-surgery-constipation-report/) — 术后与康复
+- [猫手术后躲在床底，怎样观察又不强行拖拽？](https://pet.japanmedai.com/qa/cat-hides-under-bed-after-surgery/) — 术后与康复
+- [狗拆线前很想跑，家里怎么限制活动？](https://pet.japanmedai.com/qa/dog-restless-before-suture-removal/) — 术后与康复
+- [防舔服和头套，怎么按手术部位选择？](https://pet.japanmedai.com/qa/cone-or-recovery-suit-by-surgery-site/) — 术后与康复
+- [狗术后一直哼叫，是疼还是麻醉恢复反应？](https://pet.japanmedai.com/qa/dog-whining-after-surgery-pain-or-recovery/) — 术后与康复
+- [猫麻醉醒后走路不稳，接回家前要确认什么？](https://pet.japanmedai.com/qa/cat-wobbly-after-anesthesia-pickup-checklist/) — 术后与康复
+
+#### 肝胆（4篇）
+- [狗肝酶恢复正常后，还需要怎样追踪？](https://pet.japanmedai.com/qa/dog-liver-enzymes-normalized-follow-up/) — 肝胆
+- [狗肝脏活检有什么用，风险怎样评估？](https://pet.japanmedai.com/qa/dog-liver-biopsy-purpose-and-risks/) — 肝胆
+- [狗有肝病，饮食怎样调整和选粮？](https://pet.japanmedai.com/qa/dog-liver-disease-diet-choosing-food/) — 肝胆
+- [小狗饭后行为异常，需要查肝脏吗？](https://pet.japanmedai.com/qa/puppy-odd-behavior-after-meals-liver-check/) — 肝胆
+
+#### 美容与居家安全（1篇）
+- [猫洗完澡一直躲着，是害怕还是不舒服？](https://pet.japanmedai.com/qa/cat-hides-after-bath-fear-or-unwell/) — 美容与居家安全
+
+#### 口腔家庭观察（1篇）
+- [狗口腔长了东西、口臭加重，要看哪个科？](https://pet.japanmedai.com/qa/dog-oral-mass-bad-breath-which-dept/) — 口腔家庭观察
