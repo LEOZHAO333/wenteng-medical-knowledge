@@ -13,7 +13,7 @@ ORIGIN = "https://pet.japanmedai.com"
 KEY = "02665677707787c9ab712f090a86e364"
 KEY_URL = f"{ORIGIN}/{KEY}.txt"
 ALLOWLIST = Path("pet-site/indexnow-approved-urls.txt")
-MAX_BATCH = 300  # Founder 2026-11-13: one-time backfill of all approved sitemap URLs
+MAX_BATCH = 1100  # Founder 2026-11-13: one-time backfill (300); 2026-12-01: 334 新问答 + 4 专题 + 繁體版 /zh-hant/ 一次通知
 
 class MetaRules(HTMLParser):
     def __init__(self):
@@ -34,7 +34,7 @@ def url_allowed(url):
             and not parsed.query and not parsed.fragment and url == ORIGIN + (parsed.path or "/"))
 
 def fetch(url, tries=10, wait=20):
-    """The workflow starts on push, before Vercel finishes deploying: retry 404/5xx for up to ~3 minutes."""
+    """The workflow starts on push, before Vercel finishes deploying: retry 404/5xx/network errors for up to ~3 minutes."""
     import time
     for i in range(tries):
         req = urllib.request.Request(url, headers={"User-Agent": "RiChongTong-IndexNow/1.0"})
@@ -42,29 +42,65 @@ def fetch(url, tries=10, wait=20):
             with urllib.request.urlopen(req, timeout=20) as resp:
                 return resp.status, resp.geturl(), resp.headers, resp.read()
         except urllib.error.HTTPError as e:
-            if e.code not in (404, 500, 502, 503, 504) or i == tries - 1:
+            if e.code not in (404, 429, 500, 502, 503, 504) or i == tries - 1:
                 raise
-            time.sleep(wait)
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if i == tries - 1:
+                raise
+        time.sleep(wait)
+
+
+def check_page(url, status, resolved, headers, data):
+    """Return None if the live page may be notified, else the HOLD reason.
+
+    Canonical is required and must equal the notified URL exactly: a page without a canonical is held too
+    (GPT review on PR #92, 2026-12-01).
+    """
+    if status != 200 or resolved != url:
+        return f"live page invalid (HTTP {status}, final URL {resolved})"
+    if "text/html" not in headers.get("Content-Type", "").lower():
+        return "not HTML"
+    if "noindex" in headers.get("X-Robots-Tag", "").lower():
+        return "X-Robots-Tag noindex"
+    head = MetaRules()
+    head.feed(data.decode("utf-8", errors="replace"))
+    if head.noindex:
+        return "HTML noindex"
+    if head.canonical is None:
+        return "missing canonical"
+    if head.canonical != url:
+        return f"canonical mismatch ({head.canonical})"
+    return None
+
+
+def manifest_urls(text):
+    return {line.strip() for line in text.splitlines() if line.strip() and not line.lstrip().startswith("#")}
+
+
+def urls_added_since(base_sha, approved):
+    """URLs in the current manifest that were not in the manifest at base_sha (push diff or manual re-run)."""
+    if not re.fullmatch(r"[a-f0-9]{40}", base_sha or "") or base_sha == "0" * 40:
+        raise SystemExit("HOLD: cannot inspect manifest changes (need a full 40-character base SHA)")
+    path = base_sha + ":pet-site/indexnow-approved-urls.txt"
+    exists = subprocess.run(["git", "cat-file", "-e", path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+    if subprocess.run(["git", "cat-file", "-e", base_sha], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode != 0:
+        raise SystemExit(f"HOLD: base SHA {base_sha} not found in checkout (fetch-depth too shallow?)")
+    previous = subprocess.check_output(["git", "show", path], stderr=subprocess.DEVNULL).decode("utf-8") if exists else ""
+    return sorted(approved - manifest_urls(previous))
+
 
 def main():
-    approved = {line.strip() for line in ALLOWLIST.read_text(encoding="utf-8").splitlines()
-                if line.strip() and not line.lstrip().startswith("#")}
+    approved = manifest_urls(ALLOWLIST.read_text(encoding="utf-8"))
     if any(not url_allowed(url) for url in approved):
         raise SystemExit("HOLD: invalid URL in approval manifest")
+    since = os.getenv("SINCE_SHA", "").strip()
     if os.getenv("EVENT_NAME") == "push":
-        before = os.getenv("BEFORE_SHA", "")
-        if not re.fullmatch(r"[a-f0-9]{40}", before or "") or before == "0"*40:
-            raise SystemExit("HOLD: cannot inspect manifest changes")
-        previous = subprocess.check_output(
-            ["git", "show", before + ":pet-site/indexnow-approved-urls.txt"], stderr=subprocess.DEVNULL
-        ).decode("utf-8") if subprocess.run(
-            ["git", "cat-file", "-e", before + ":pet-site/indexnow-approved-urls.txt"],
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
-        ).returncode == 0 else ""
-        earlier = {x.strip() for x in previous.splitlines() if x.strip() and not x.lstrip().startswith("#")}
-        urls = sorted(approved - earlier)
+        urls = urls_added_since(os.getenv("BEFORE_SHA", ""), approved)
+    elif since:
+        # Manual re-run after a HOLD: re-notify everything the manifest added since that commit.
+        urls = urls_added_since(since, approved)
     else:
-        urls = [os.environ.get("REQUESTED_URL", "").strip()]
+        urls = [u for u in [os.environ.get("REQUESTED_URL", "").strip()] if u]
     if not urls:
         print("No newly approved URL. No request sent.")
         return
@@ -73,20 +109,24 @@ def main():
     status, resolved, headers, data = fetch(KEY_URL)
     if status != 200 or resolved != KEY_URL or data.decode("utf-8").strip() != KEY:
         raise SystemExit("HOLD: public domain key check failed")
-    safe = []
-    for url in urls:
-        status, resolved, headers, data = fetch(url)
-        if status != 200 or resolved != url:
-            raise SystemExit(f"HOLD: live page invalid: {url}")
-        if "text/html" not in headers.get("Content-Type", "").lower():
-            raise SystemExit(f"HOLD: not HTML: {url}")
-        if "noindex" in headers.get("X-Robots-Tag", "").lower():
-            raise SystemExit(f"HOLD: X-Robots-Tag noindex: {url}")
-        head = MetaRules()
-        head.feed(data.decode("utf-8", errors="replace"))
-        if head.noindex or (head.canonical and head.canonical != url):
-            raise SystemExit(f"HOLD: HTML noindex/canonical mismatch: {url}")
-        safe.append(url)
+
+    from concurrent.futures import ThreadPoolExecutor
+
+    def verify(url):
+        try:
+            return url, check_page(url, *fetch(url))
+        except Exception as e:  # noqa: BLE001 - report every failing URL, then hold the whole batch
+            return url, f"fetch failed: {e}"
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(verify, urls))
+    problems = [(u, why) for u, why in results if why]
+    if problems:
+        for u, why in problems[:50]:
+            print(f"HOLD {u}: {why}")
+        raise SystemExit(f"HOLD: {len(problems)} of {len(urls)} URLs failed live checks; nothing was sent. "
+                         "Fix them, then re-run via workflow_dispatch with since_sha set to the manifest's previous commit.")
+    safe = [u for u, _ in results]
     import json
     body = json.dumps({"host": "pet.japanmedai.com", "key": KEY, "keyLocation": KEY_URL, "urlList": safe}).encode("utf-8")
     req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, method="POST",

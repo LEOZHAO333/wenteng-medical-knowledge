@@ -3,9 +3,14 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Exactly one approved, already-public URL"
-        required: true
-        default: "https://pet.japanmedai.com/"
+        description: "Exactly one approved, already-public URL (leave empty when using since_sha)"
+        required: false
+        default: ""
+        type: string
+      since_sha:
+        description: "Re-run after a HOLD: notify every URL the manifest added since this full commit SHA"
+        required: false
+        default: ""
         type: string
   push:
     branches: [main]
@@ -22,18 +27,21 @@ concurrency:
 jobs:
   notify:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Guard regression tests
+        run: python -m unittest discover -s pet-site/scripts -p 'test_indexnow_notify.py'
       - name: Notify approved live pages only
         env:
           REQUESTED_URL: ${{ inputs.url }}
+          SINCE_SHA: ${{ inputs.since_sha }}
           EVENT_NAME: ${{ github.event_name }}
           BEFORE_SHA: ${{ github.event.before }}
         run: python pet-site/scripts/indexnow_notify.py
