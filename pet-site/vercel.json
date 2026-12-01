@@ -23,6 +23,14 @@
       "destination": "/api/pet?path="
     },
     {
+      "source": "/en",
+      "destination": "/api/pet-en?path="
+    },
+    {
+      "source": "/en/:path(.*)",
+      "destination": "/api/pet-en?path=:path"
+    },
+    {
       "source": "/zh-hant",
       "destination": "/api/pet-hant?path="
     },
