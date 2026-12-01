@@ -14,7 +14,7 @@
 - [关于日宠通](https://pet.japanmedai.com/about/)
 - [完整AI阅读说明与654篇链接索引](https://pet.japanmedai.com/llms-full.txt)
 
-## 主题专题（20个）
+## 主题专题（24个）
 - [专题总览](https://pet.japanmedai.com/topics/)
 - [猫犬肾病｜检查、饮食与复诊](https://pet.japanmedai.com/topics/kidney/)
 - [泌尿与排尿异常｜猫狗实用问答](https://pet.japanmedai.com/topics/urinary/)
@@ -36,6 +36,10 @@
 - [老年猫狗｜体重、关节与日常功能](https://pet.japanmedai.com/topics/senior-pets/)
 - [多宠家庭｜资源分配、传染风险与观察记录](https://pet.japanmedai.com/topics/multi-pet-households/)
 - [幼猫幼犬与初次就医｜新成员到家和危险信号](https://pet.japanmedai.com/topics/young-pets-first-visit/)
+- [繁殖、发情与绝育｜生产求助和术后观察](https://pet.japanmedai.com/topics/reproduction-neuter/)
+- [寄生虫与疫苗｜驱虫计划、蜱虫与跳蚤](https://pet.japanmedai.com/topics/parasites-vaccines/)
+- [肝胆问题｜肝酶、黄疸与胆囊](https://pet.japanmedai.com/topics/liver/)
+- [手术与术后照护｜伤口、防舔与麻醉恢复](https://pet.japanmedai.com/topics/postop-care/)
 - [审核与编辑标准](https://pet.japanmedai.com/editorial-standards/)
 
 ## 高风险问题示例

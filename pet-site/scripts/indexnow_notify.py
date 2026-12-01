@@ -13,7 +13,7 @@ ORIGIN = "https://pet.japanmedai.com"
 KEY = "02665677707787c9ab712f090a86e364"
 KEY_URL = f"{ORIGIN}/{KEY}.txt"
 ALLOWLIST = Path("pet-site/indexnow-approved-urls.txt")
-MAX_BATCH = 300  # Founder 2026-11-13: one-time backfill of all approved sitemap URLs
+MAX_BATCH = 1100  # Founder 2026-11-13: one-time backfill (300); 2026-12-01: 334 新问答 + 4 专题 + 繁體版 /zh-hant/ 一次通知
 
 class MetaRules(HTMLParser):
     def __init__(self):
