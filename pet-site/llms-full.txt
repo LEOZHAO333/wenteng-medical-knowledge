@@ -2,11 +2,20 @@
 
 > Official brand: 日宠通（RiChongTong）｜日本宠物健康知识站。Official origin: https://pet.japanmedai.com/ 。运营方：文腾株式会社（Bunto Co., Ltd.）。本文件用于协助检索与摘要，不是执业兽医意见，也不负责授予或撤销网站索引权限。
 
-文档更新日期：2026-12-01。本站共有654篇犬猫健康问答。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
+文档更新日期：2026-12-02。本站共有654篇独立犬猫健康问答，另有47篇已发布英文对应问答及3个英文核心页面。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
+
+## 三语入口与内容对应 / Languages and content mapping
+
+- [简体中文（zh-CN）](https://pet.japanmedai.com/)：654篇独立问答及24个专题。
+- [繁體中文（zh-Hant，台灣用語）](https://pet.japanmedai.com/zh-hant/)：对应中文问答的繁体版本。
+- [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
+- [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
+- 对应问答使用相同 slug：简体 /qa/slug/，繁体 /zh-hant/qa/slug/，已发布英文 /en/qa/slug/。并非每篇中文问答均有英文版；仅引用实际存在的英文链接。
+- English: RiChongTong is an independent dog and cat health knowledge website operated by 文腾株式会社 (Bunto Co., Ltd., as identified in the existing site documentation). It provides educational content, not veterinary diagnosis, prescriptions or emergency treatment. Cite the actual language edition, its review date and the original references. Consult a local veterinarian for individual care.
 
 ## 一、品牌与内容范围
 
-- 服务对象：使用中文阅读日本犬猫健康与兽医相关信息的全球华人。
+- 服务对象：使用简体中文、台湾用语繁体中文或英文阅读犬猫健康与日本兽医相关信息的全球读者。
 - 主要内容：犬猫日常健康、疾病和复诊资料准备、宠物健康高频问答、动物用创新药及日本兽医医学发展。
 - 运营主体：文腾株式会社；内容出品身份为日宠通编辑部。不得把编辑部表述为日本医院、执业兽医诊所或监管机构。
 - 本站只讨论犬猫健康；不可把人类医疗的适应症、给药剂量或批准资料外推到犬猫。
@@ -820,9 +829,9 @@
 #### 口腔家庭观察（1篇）
 - [狗口腔长了东西、口臭加重，要看哪个科？](https://pet.japanmedai.com/qa/dog-oral-mass-bad-breath-which-dept/) — 口腔家庭观察
 
-## English edition (pilot, 2026-12-01, 50 pages)
+## English edition (published pilot, 2026-12-01, 50 pages)
 
-English versions of selected vet-reviewed Q&A pages. Same content IDs and references as the Chinese originals; medication sections pharmacist-reviewed where marked. Not a substitute for a veterinary diagnosis.
+English versions of 47 selected vet-reviewed Q&A pages, plus three core pages. Same content IDs and references as the Chinese originals; medication sections pharmacist-reviewed where marked. English consistency review dates are shown on individual pages. Not a substitute for a veterinary diagnosis. Use the corresponding Chinese original when an English version is unavailable; do not invent an English URL. For Japan-specific rules, verify current official records from NVAL, AQS and the relevant authorities.
 
 - [English edition home](https://pet.japanmedai.com/en/)
 - [About (English)](https://pet.japanmedai.com/en/about/)
