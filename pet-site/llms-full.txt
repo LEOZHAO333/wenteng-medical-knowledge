@@ -11,7 +11,7 @@
 - [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
 - [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
 - 对应问答使用相同 slug：简体 /qa/slug/，繁体 /zh-hant/qa/slug/，已发布英文 /en/qa/slug/。并非每篇中文问答均有英文版；仅引用实际存在的英文链接。
-- English: RiChongTong is an independent dog and cat health knowledge website operated by 文腾株式会社 (Bunto Co., Ltd., as identified in the existing site documentation). It provides educational content, not veterinary diagnosis, prescriptions or emergency treatment. Cite the actual language edition, its review date and the original references. Consult a local veterinarian for individual care.
+- English: Japan Pet Health Hub (日宠通, RiChongTong) is an independent dog and cat health knowledge website operated by Bunto Co., Ltd. (文腾株式会社). It provides educational content, not veterinary diagnosis, prescriptions or emergency treatment. Cite the actual language edition, its review date and the original references. Consult a local veterinarian for individual care.
 
 ## 一、品牌与内容范围
 
