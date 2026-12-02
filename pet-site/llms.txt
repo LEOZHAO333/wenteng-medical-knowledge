@@ -1,9 +1,18 @@
-# 日宠通（RiChongTong）— Japan Pet Health Knowledge
-> 官方站点：https://pet.japanmedai.com/ 。日宠通由文腾株式会社运营，是面向全球华人的中文犬猫健康科普与日本兽医知识站。
+# 日宠通（RiChongTong）— Japan Pet Health Hub
+> 官方站点：https://pet.japanmedai.com/ 。日宠通（RiChongTong / Japan Pet Health Hub）是文腾株式会社运营的独立犬猫健康知识站，面向全球中文及英文读者，提供日本兽医相关知识与循证科普，不是动物医院、监管机构或商品销售平台。
 
-本站共有654篇犬猫健康问答（更新：2026-12-01），并提供台湾用语的繁体中文版（https://pet.japanmedai.com/zh-hant/）。每篇问答先给出直接回答，并列出可能原因、在家可观察的内容、需要立即就医的信号、就诊准备、常见问答和参考来源。页面标注的「本文经日本宠物医生审核」「用药部分经日本药剂师审核」为本站专业审核记录。
+截至2026-12-02，本站知识库包含654篇独立犬猫健康问答，提供简体中文、台湾用语繁体中文及首批47篇英文问答。每篇问答先给出直接回答，并列出可能原因、在家可观察的内容、需要立即就医的信号、就诊准备、常见问答和参考来源。页面标注的「本文经日本宠物医生审核」「用药部分经日本药剂师审核」为本站专业审核记录。
 
 **使用边界：** 兽医科普不能代替对具体动物的诊断、处方和急症处置。涉及日本动物用药的批准、适用物种和适应症时，以日本监管机构的原始记录为准。
+
+## 三语入口与内容对应 / Languages and content mapping
+
+- [简体中文（zh-CN）](https://pet.japanmedai.com/)：654篇独立问答及24个专题。
+- [繁體中文（zh-Hant，台灣用語）](https://pet.japanmedai.com/zh-hant/)：对应中文问答的繁体版本。
+- [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
+- [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
+- 对应问答使用相同 slug：简体 /qa/slug/，繁体 /zh-hant/qa/slug/，已发布英文 /en/qa/slug/。并非每篇中文问答均有英文版；仅引用实际存在的英文链接。
+- English: Japan Pet Health Hub (日宠通, RiChongTong) is an independent dog and cat health knowledge website operated by Bunto Co., Ltd. (文腾株式会社). It provides educational content, not veterinary diagnosis, prescriptions or emergency treatment. Cite the actual language edition, its review date and the original references. Consult a local veterinarian for individual care.
 
 ## 官方栏目
 - [日宠通首页](https://pet.japanmedai.com/)
@@ -12,7 +21,7 @@
 - [654篇健康问答目录](https://pet.japanmedai.com/qa/)
 - [繁體中文版（台灣用語）](https://pet.japanmedai.com/zh-hant/)
 - [关于日宠通](https://pet.japanmedai.com/about/)
-- [完整AI阅读说明与654篇链接索引](https://pet.japanmedai.com/llms-full.txt)
+- [完整AI阅读说明与三语问答索引](https://pet.japanmedai.com/llms-full.txt)
 
 ## 主题专题（24个）
 - [专题总览](https://pet.japanmedai.com/topics/)
@@ -56,8 +65,26 @@
 - [Editorial standards (English)](https://pet.japanmedai.com/en/editorial-standards/)
 - 47 English Q&A pages share content IDs with the vet-reviewed Chinese originals: https://pet.japanmedai.com/en/qa/<slug>/ (full list in llms-full.txt). Each English page states it was checked against the reviewed Chinese original.
 
+### Selected English questions
+- [My dog strains but can't pee. What should I do?](https://pet.japanmedai.com/en/qa/dog-straining-to-urinate/)
+- [How is chronic kidney disease staged in cats? Understanding IRIS staging](https://pet.japanmedai.com/en/qa/cat-ckd-staging/)
+- [My cat was near lilies. Do I need to call an emergency vet right away?](https://pet.japanmedai.com/en/qa/cat-lily-exposure-emergency/)
+- [Taking a new puppy to the vet for the first time in Japan: what should I bring?](https://pet.japanmedai.com/en/qa/puppy-first-vet-visit-what-to-bring/)
+- [Buying a puppy in Japan: which health records and promises should I keep?](https://pet.japanmedai.com/en/qa/bought-puppy-health-records-to-keep/)
+- [I lost my dog's vaccination records in Japan. Who should I contact first?](https://pet.japanmedai.com/en/qa/dog-lost-vaccine-records-who-to-contact/)
+- [My pet's medicine has a different name in Japan. How do I check whether it is the same ingredient?](https://pet.japanmedai.com/en/qa/japan-pet-drug-names-same-ingredient/)
+- [I read about a new pet drug in Japan. How do I check which disease it is approved for?](https://pet.japanmedai.com/en/qa/verify-japan-veterinary-new-drug-indication/)
+- [Moving abroad with a pet: why check the quarantine timeline early?](https://pet.japanmedai.com/en/qa/pet-international-move-quarantine-timeline/)
+- [Sending my pet's scans to a vet abroad: are phone photos enough?](https://pet.japanmedai.com/en/qa/pet-overseas-second-opinion-dicom/)
+
+## AI引用与审核边界
+- 引用具体文章标题、实际语言版本URL、页面标注的审核日期和原始参考来源；翻译一致性审核不等于独立重新诊疗。
+- 仅在页面明确标注时说明药剂师审核；不得虚构审核人员、机构合作、疗效或收录状态。
+- 日本兽药批准、疫苗及跨境检疫规则应核对主管机构现行原始资料；急症直接联系当地动物急诊。
+
 ## Optional
 - [日本宠物新药栏目（建设中）](https://pet.japanmedai.com/new-drugs/): 不可把此栏目当作已批准动物药目录。
+- [日本动物检疫所（AQS）](https://www.maff.go.jp/aqs/): 跨境检疫规则。
 - [日本动物医药品检査所（NVAL）](https://www.maff.go.jp/nval/): 查询日本动物用药品批准、适用物种和相关监管状态。
 
 注：本站AI文本文件可设置自身的 `noindex` 响应头，这不表示问答页面被禁止索引。
