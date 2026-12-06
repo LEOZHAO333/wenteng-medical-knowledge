@@ -1,6 +1,6 @@
 {
-  "title": "日宠通生产654条问答与知识库ID候选对照",
-  "checkedAt": "2026-12-01",
+  "title": "日宠通生产659条问答与知识库ID候选对照",
+  "checkedAt": "2026-12-06",
   "status": "draft_crosswalk_not_publication_approval",
   "scope": "生产主分支pet-site/api/pet.js目前包含90篇问答（原40＋2026-10-30新增50）；本表是知识库条目对应关系的编辑审计，不是对生产状态、搜索收录或医疗审核真实性的独立认证。",
   "rules": [
@@ -19,11 +19,11 @@
     "new_topic_no_library_id（2026-11-21）：肿瘤治疗与临终照护9篇，来源 review-hub PR #181，待日本宠物医生审核确认后上线。"
   ],
   "counts": {
-    "runtime": 654,
+    "runtime": 659,
     "exactSlug": 119,
     "similarQuestion": 27,
     "relatedOnly": 2,
-    "newTopic": 506
+    "newTopic": 511
   },
   "items": [
     {
@@ -9173,6 +9173,76 @@
       "rendererSlug": "dog-stronger-urine-smell-check",
       "rendererTitle": "狗的尿味变重了，需要检查吗？",
       "rendererSpecies": "狗",
+      "rendererSource": "pet-site/api/pet.js",
+      "matchedKnowledgeId": null,
+      "candidateKnowledgeId": null,
+      "candidateSourcePath": null,
+      "matchStatus": "new_topic_no_library_id",
+      "canonicalAction": "keep_renderer_slug_unchanged_pending_review",
+      "medicalReviewStatus": "pending",
+      "publishDecision": "not_authorized"
+    },
+    {
+      "rendererOrdinal": 655,
+      "rendererSlug": "cat-coat-supplements-appearance-vs-disease",
+      "rendererTitle": "猫美毛产品很多，怎样区分外观改善和疾病治疗？",
+      "rendererSpecies": "猫",
+      "rendererSource": "pet-site/api/pet.js",
+      "matchedKnowledgeId": null,
+      "candidateKnowledgeId": null,
+      "candidateSourcePath": null,
+      "matchStatus": "new_topic_no_library_id",
+      "canonicalAction": "keep_renderer_slug_unchanged_pending_review",
+      "medicalReviewStatus": "pending",
+      "publishDecision": "not_authorized"
+    },
+    {
+      "rendererOrdinal": 656,
+      "rendererSlug": "cat-calcium-supplement-diet-history-first",
+      "rendererTitle": "猫补钙前，哪些饮食信息要告诉医生？",
+      "rendererSpecies": "猫",
+      "rendererSource": "pet-site/api/pet.js",
+      "matchedKnowledgeId": null,
+      "candidateKnowledgeId": null,
+      "candidateSourcePath": null,
+      "matchStatus": "new_topic_no_library_id",
+      "canonicalAction": "keep_renderer_slug_unchanged_pending_review",
+      "medicalReviewStatus": "pending",
+      "publishDecision": "not_authorized"
+    },
+    {
+      "rendererOrdinal": 657,
+      "rendererSlug": "cat-lysine-claims-evidence",
+      "rendererTitle": "猫赖氨酸产品宣传很多，主人该怎样寻找可靠依据？",
+      "rendererSpecies": "猫",
+      "rendererSource": "pet-site/api/pet.js",
+      "matchedKnowledgeId": null,
+      "candidateKnowledgeId": null,
+      "candidateSourcePath": null,
+      "matchStatus": "new_topic_no_library_id",
+      "canonicalAction": "keep_renderer_slug_unchanged_pending_review",
+      "medicalReviewStatus": "pending",
+      "publishDecision": "not_authorized"
+    },
+    {
+      "rendererOrdinal": 658,
+      "rendererSlug": "cat-goat-milk-not-complete-diet",
+      "rendererTitle": "猫喝羊奶能替代完整主食吗？",
+      "rendererSpecies": "猫",
+      "rendererSource": "pet-site/api/pet.js",
+      "matchedKnowledgeId": null,
+      "candidateKnowledgeId": null,
+      "candidateSourcePath": null,
+      "matchStatus": "new_topic_no_library_id",
+      "canonicalAction": "keep_renderer_slug_unchanged_pending_review",
+      "medicalReviewStatus": "pending",
+      "publishDecision": "not_authorized"
+    },
+    {
+      "rendererOrdinal": 659,
+      "rendererSlug": "cat-oral-water-additive-not-dental-exam",
+      "rendererTitle": "猫用的口腔水，能替代必要的牙科检查吗？",
+      "rendererSpecies": "猫",
       "rendererSource": "pet-site/api/pet.js",
       "matchedKnowledgeId": null,
       "candidateKnowledgeId": null,

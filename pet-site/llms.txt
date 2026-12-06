@@ -1,13 +1,13 @@
 # 日宠通（RiChongTong）— Japan Pet Health Hub
 > 官方站点：https://pet.japanmedai.com/ 。日宠通（RiChongTong / Japan Pet Health Hub）是文腾株式会社运营的独立犬猫健康知识站，面向全球中文及英文读者，提供日本兽医相关知识与循证科普，不是动物医院、监管机构或商品销售平台。
 
-截至2026-12-02，本站知识库包含654篇独立犬猫健康问答，提供简体中文、台湾用语繁体中文及首批47篇英文问答。每篇问答先给出直接回答，并列出可能原因、在家可观察的内容、需要立即就医的信号、就诊准备、常见问答和参考来源。页面标注的「本文经日本宠物医生审核」「用药部分经日本药剂师审核」为本站专业审核记录。
+截至2026-12-06，本站知识库包含659篇独立犬猫健康问答，提供简体中文、台湾用语繁体中文及首批47篇英文问答。每篇问答先给出直接回答，并列出可能原因、在家可观察的内容、需要立即就医的信号、就诊准备、常见问答和参考来源。页面标注的「本文经日本宠物医生审核」「用药部分经日本药剂师审核」为本站专业审核记录。
 
 **使用边界：** 兽医科普不能代替对具体动物的诊断、处方和急症处置。涉及日本动物用药的批准、适用物种和适应症时，以日本监管机构的原始记录为准。
 
 ## 三语入口与内容对应 / Languages and content mapping
 
-- [简体中文（zh-CN）](https://pet.japanmedai.com/)：654篇独立问答及24个专题。
+- [简体中文（zh-CN）](https://pet.japanmedai.com/)：659篇独立问答及24个专题。
 - [繁體中文（zh-Hant，台灣用語）](https://pet.japanmedai.com/zh-hant/)：对应中文问答的繁体版本。
 - [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
 - [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
@@ -18,7 +18,7 @@
 - [日宠通首页](https://pet.japanmedai.com/)
 - [猫健康知识](https://pet.japanmedai.com/cat/)
 - [狗健康知识](https://pet.japanmedai.com/dog/)
-- [654篇健康问答目录](https://pet.japanmedai.com/qa/)
+- [659篇健康问答目录](https://pet.japanmedai.com/qa/)
 - [繁體中文版（台灣用語）](https://pet.japanmedai.com/zh-hant/)
 - [关于日宠通](https://pet.japanmedai.com/about/)
 - [完整AI阅读说明与三语问答索引](https://pet.japanmedai.com/llms-full.txt)

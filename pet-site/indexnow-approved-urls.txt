@@ -1428,3 +1428,14 @@ https://pet.japanmedai.com/en/qa/japan-pet-drug-names-same-ingredient/
 https://pet.japanmedai.com/en/qa/verify-japan-veterinary-new-drug-indication/
 https://pet.japanmedai.com/en/qa/pet-international-move-quarantine-timeline/
 https://pet.japanmedai.com/en/qa/pet-overseas-second-opinion-dicom/
+# 2026-12-06 Founder「日宠通内容审核 没有问题再上线」：猫营养与日常护理 5 篇（简体＋繁體）
+https://pet.japanmedai.com/qa/cat-coat-supplements-appearance-vs-disease/
+https://pet.japanmedai.com/qa/cat-calcium-supplement-diet-history-first/
+https://pet.japanmedai.com/qa/cat-lysine-claims-evidence/
+https://pet.japanmedai.com/qa/cat-goat-milk-not-complete-diet/
+https://pet.japanmedai.com/qa/cat-oral-water-additive-not-dental-exam/
+https://pet.japanmedai.com/zh-hant/qa/cat-coat-supplements-appearance-vs-disease/
+https://pet.japanmedai.com/zh-hant/qa/cat-calcium-supplement-diet-history-first/
+https://pet.japanmedai.com/zh-hant/qa/cat-lysine-claims-evidence/
+https://pet.japanmedai.com/zh-hant/qa/cat-goat-milk-not-complete-diet/
+https://pet.japanmedai.com/zh-hant/qa/cat-oral-water-additive-not-dental-exam/
