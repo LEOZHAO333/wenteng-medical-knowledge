@@ -2,11 +2,11 @@
 
 > Official brand: 日宠通（RiChongTong）｜日本宠物健康知识站。Official origin: https://pet.japanmedai.com/ 。运营方：文腾株式会社（Bunto Co., Ltd.）。本文件用于协助检索与摘要，不是执业兽医意见，也不负责授予或撤销网站索引权限。
 
-文档更新日期：2026-12-02。本站共有654篇独立犬猫健康问答，另有47篇已发布英文对应问答及3个英文核心页面。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
+文档更新日期：2026-12-06。本站共有659篇独立犬猫健康问答，另有47篇已发布英文对应问答及3个英文核心页面。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
 
 ## 三语入口与内容对应 / Languages and content mapping
 
-- [简体中文（zh-CN）](https://pet.japanmedai.com/)：654篇独立问答及24个专题。
+- [简体中文（zh-CN）](https://pet.japanmedai.com/)：659篇独立问答及24个专题。
 - [繁體中文（zh-Hant，台灣用語）](https://pet.japanmedai.com/zh-hant/)：对应中文问答的繁体版本。
 - [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
 - [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
@@ -93,7 +93,7 @@
 > 本文件是 AI 内容解释与来源导航文档，不是日本动物医疗许可证明，不提供商品购买、处方或跨境兽药销售入口。
 
 
-## 七、654篇健康问答索引（2026-12-01）
+## 七、659篇健康问答索引（2026-12-06）
 
 每个链接对应一篇独立问答页，后附主题分类。
 
@@ -828,6 +828,14 @@
 
 #### 口腔家庭观察（1篇）
 - [狗口腔长了东西、口臭加重，要看哪个科？](https://pet.japanmedai.com/qa/dog-oral-mass-bad-breath-which-dept/) — 口腔家庭观察
+
+### 猫营养与日常护理（2026-12-06新增5篇）
+
+- [猫美毛产品很多，怎样区分外观改善和疾病治疗？](https://pet.japanmedai.com/qa/cat-coat-supplements-appearance-vs-disease/) — 皮肤与被毛
+- [猫补钙前，哪些饮食信息要告诉医生？](https://pet.japanmedai.com/qa/cat-calcium-supplement-diet-history-first/) — 营养与进食
+- [猫赖氨酸产品宣传很多，主人该怎样寻找可靠依据？](https://pet.japanmedai.com/qa/cat-lysine-claims-evidence/) — 多宠与传染
+- [猫喝羊奶能替代完整主食吗？](https://pet.japanmedai.com/qa/cat-goat-milk-not-complete-diet/) — 营养与进食
+- [猫用的口腔水，能替代必要的牙科检查吗？](https://pet.japanmedai.com/qa/cat-oral-water-additive-not-dental-exam/) — 口腔与牙齿
 
 ## English edition (published pilot, 2026-12-01, 50 pages)
 

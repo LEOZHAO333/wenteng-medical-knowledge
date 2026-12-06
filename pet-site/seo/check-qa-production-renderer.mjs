@@ -44,22 +44,22 @@ const sitemap=render(prod,'sitemap.xml');
 const links=extractSitemap(sitemap.body);
 const byUrl=new Map(links.map(x=>[x.url,x.lastmod]));
 
-check('production sitemap HTTP response and 1424 URL entries (687 简体 + 687 繁體 + 50 English pilot)',()=>{
+check('production sitemap HTTP response and 1434 URL entries (692 简体 + 692 繁體 + 50 English pilot)',()=>{
   assert.equal(sitemap.statusCode,200);
   assert.match(sitemap.headers['content-type'],/application\/xml/);
-  assert.equal(links.length,1424);
-  assert.equal(byUrl.size,1424,'duplicate sitemap URL');
+  assert.equal(links.length,1434);
+  assert.equal(byUrl.size,1434,'duplicate sitemap URL');
   assert.equal(links.filter(x=>x.url.startsWith(BASE+'/en/')).length,50);
   assert.equal(links.filter(x=>isEnArticleUrl(x.url)).length,47);
-  assert.equal(links.filter(x=>isArticleUrl(x.url)).length,654);
-  assert.equal(links.filter(x=>isHantArticleUrl(x.url)).length,654);
+  assert.equal(links.filter(x=>isArticleUrl(x.url)).length,659);
+  assert.equal(links.filter(x=>isHantArticleUrl(x.url)).length,659);
   assert.ok(links.every(x=>x.url.startsWith(BASE+'/')));
 });
 check('four updated directory lastmod, About unchanged',()=>{
   for(const p of ['', 'cat/', 'dog/', 'qa/'])assert.equal(byUrl.get(BASE+'/'+p),'2026-12-01',p);
   assert.equal(byUrl.get(BASE+'/about/'),'2026-10-17');
 });
-check('654 article URL records resolve to HTTP 200 and correct canonical',()=>{
+check('659 article URL records resolve to HTTP 200 and correct canonical',()=>{
   const qa=links.filter(x=>isArticleUrl(x.url));
   for(const {url} of qa){
     const slug=url.slice(BASE.length+1,-1);
@@ -107,12 +107,12 @@ check('robots and non-indexable pages',()=>{
   assert.equal(unknown.statusCode,404);
   assert.equal(unknown.headers['x-robots-tag'],'noindex, follow');
 });
-check('AI static index covers all 654 sitemap article URLs exactly once',()=>{
+check('AI static index covers all 659 sitemap article URLs exactly once',()=>{
   const full=readFileSync(resolve(dir,'../llms-full.txt'),'utf8');
   const indexed=[...full.matchAll(/https:\/\/pet\.japanmedai\.com\/qa\/([a-z0-9-]+)\/\)/g)]
     .map(m=>BASE+'/qa/'+m[1]+'/');
-  assert.equal(indexed.length,654);
-  assert.equal(new Set(indexed).size,654);
+  assert.equal(indexed.length,659);
+  assert.equal(new Set(indexed).size,659);
   const sitemapQA=new Set(links.filter(x=>isArticleUrl(x.url)).map(x=>x.url));
   for(const url of indexed)assert.ok(sitemapQA.has(url),url);
 });
@@ -121,7 +121,7 @@ check('繁體版 /zh-hant/ twins: every sitemap URL renders with zh-Hant canonic
   process.env.VERCEL_ENV='production';delete require.cache[hantPath];
   const hant=require(hantPath);
   const hantLinks=links.filter(x=>x.url.startsWith(BASE+'/zh-hant/'));
-  assert.equal(hantLinks.length,687);
+  assert.equal(hantLinks.length,692);
   for(const {url} of hantLinks){
     const rel=url.slice((BASE+'/zh-hant/').length).replace(/\/$/,'');
     const page=render(hant,rel);
