@@ -2,11 +2,11 @@
 
 > Official brand: 日宠通（RiChongTong）｜日本宠物健康知识站。Official origin: https://pet.japanmedai.com/ 。运营方：文腾株式会社（Bunto Co., Ltd.）。本文件用于协助检索与摘要，不是执业兽医意见，也不负责授予或撤销网站索引权限。
 
-文档更新日期：2026-12-06。本站共有659篇独立犬猫健康问答，另有47篇已发布英文对应问答及3个英文核心页面。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
+文档更新日期：2026-12-20。本站共有679篇独立宠物健康问答（犬猫为主，另有兔子15篇、仓鼠5篇），另有47篇已发布英文对应问答及3个英文核心页面。每篇问答另有台湾用语的繁体中文版，网址在 https://pet.japanmedai.com/zh-hant/ 之后接相同路径，例如 /zh-hant/qa/cat-dandruff/。本文件不提供针对单个动物的处方或治疗建议。
 
 ## 三语入口与内容对应 / Languages and content mapping
 
-- [简体中文（zh-CN）](https://pet.japanmedai.com/)：659篇独立问答及24个专题。
+- [简体中文（zh-CN）](https://pet.japanmedai.com/)：679篇独立问答及24个专题。
 - [繁體中文（zh-Hant，台灣用語）](https://pet.japanmedai.com/zh-hant/)：对应中文问答的繁体版本。
 - [English (en)](https://pet.japanmedai.com/en/)：首批47篇英文问答及3个核心页面，共50页；英文问答与中文原文共用内容标识及参考来源，不是新增47个独立医学主题。
 - [XML sitemap](https://pet.japanmedai.com/sitemap.xml)：公开页面发现入口；不代表搜索引擎已收录。
@@ -18,7 +18,7 @@
 - 服务对象：使用简体中文、台湾用语繁体中文或英文阅读犬猫健康与日本兽医相关信息的全球读者。
 - 主要内容：犬猫日常健康、疾病和复诊资料准备、宠物健康高频问答、动物用创新药及日本兽医医学发展。
 - 运营主体：文腾株式会社；内容出品身份为日宠通编辑部。不得把编辑部表述为日本医院、执业兽医诊所或监管机构。
-- 本站只讨论犬猫健康；不可把人类医疗的适应症、给药剂量或批准资料外推到犬猫。
+- 本站以犬猫健康为主，2026-12-20起增加兔子、仓鼠健康问答；不可把人类医疗的适应症、给药剂量或批准资料外推到动物，也不可把犬猫的用药和处理方法直接套用到兔子、仓鼠。
 
 ## 二、如何引用本站内容
 
@@ -93,7 +93,7 @@
 > 本文件是 AI 内容解释与来源导航文档，不是日本动物医疗许可证明，不提供商品购买、处方或跨境兽药销售入口。
 
 
-## 七、659篇健康问答索引（2026-12-06）
+## 七、679篇健康问答索引（2026-12-20）
 
 每个链接对应一篇独立问答页，后附主题分类。
 
@@ -836,6 +836,29 @@
 - [猫赖氨酸产品宣传很多，主人该怎样寻找可靠依据？](https://pet.japanmedai.com/qa/cat-lysine-claims-evidence/) — 多宠与传染
 - [猫喝羊奶能替代完整主食吗？](https://pet.japanmedai.com/qa/cat-goat-milk-not-complete-diet/) — 营养与进食
 - [猫用的口腔水，能替代必要的牙科检查吗？](https://pet.japanmedai.com/qa/cat-oral-water-additive-not-dental-exam/) — 口腔与牙齿
+
+### 兔子与仓鼠健康（2026-12-20新增20篇）
+
+- [兔子牙齿长了，可以自己剪吗？](https://pet.japanmedai.com/qa/rabbit-overgrown-teeth-no-home-clipping/) — 兔子·口腔与牙齿
+- [兔子软便粘屁股，怎样分清是哪种排泄物？](https://pet.japanmedai.com/qa/rabbit-soft-stool-cecotrope-vs-diarrhea/) — 兔子·消化与营养
+- [兔子肚子鼓又不愿动，能先揉肚子观察吗？](https://pet.japanmedai.com/qa/rabbit-bloated-belly-no-massage-vet-now/) — 兔子·急症与意外
+- [兔子尿液颜色变深或有白色沉淀，需要检查吗？](https://pet.japanmedai.com/qa/rabbit-urine-color-white-sediment-check/) — 兔子·泌尿
+- [兔子掉毛时，需要和猫一样喂化毛膏吗？](https://pet.japanmedai.com/qa/rabbit-shedding-no-routine-hairball-paste/) — 兔子·美容与居家安全
+- [兔子耳朵有结痂，能自己抠掉吗？](https://pet.japanmedai.com/qa/rabbit-ear-crusts-do-not-pick/) — 兔子·皮肤与耳科
+- [兔子脚底红了，笼子底面需要怎样评估？](https://pet.japanmedai.com/qa/rabbit-red-feet-floor-assessment/) — 兔子·皮肤与被毛
+- [兔子夏天趴着喘，如何尽快求助？](https://pet.japanmedai.com/qa/rabbit-heatstroke-panting-first-aid/) — 兔子·急症与意外
+- [兔子绝育前，禁食安排能照搬猫狗吗？](https://pet.japanmedai.com/qa/rabbit-neuter-fasting-not-like-cats-dogs/) — 兔子·幼宠与手术
+- [兔子洗澡后没精神，什么时候联系医院？](https://pet.japanmedai.com/qa/rabbit-lethargic-after-bath/) — 兔子·急症与意外
+- [兔子不让抱，怎样带去医院不容易受伤？](https://pet.japanmedai.com/qa/rabbit-dislikes-holding-safe-vet-transport/) — 兔子·出行与行为
+- [兔子突然拖后腿，搬动前应该问谁？](https://pet.japanmedai.com/qa/rabbit-sudden-hind-leg-dragging/) — 兔子·神经与急症
+- [两只兔子打架咬伤，表面小伤口要检查吗？](https://pet.japanmedai.com/qa/rabbit-fight-bite-small-wound/) — 兔子·多宠与传染
+- [老兔子越来越瘦，体检要重点问什么？](https://pet.japanmedai.com/qa/senior-rabbit-weight-loss-checkup/) — 兔子·高龄宠物
+- [想养兔子，附近没有异宠医院该怎样提前准备？](https://pet.japanmedai.com/qa/rabbit-before-adopting-no-exotic-vet/) — 兔子·幼宠与初次就医
+- [仓鼠白天睡得多，怎样判断是不是精神不好？](https://pet.japanmedai.com/qa/hamster-sleeps-daytime-lethargy-check/) — 仓鼠·行为与环境
+- [仓鼠突然不吃东西，要找能看异宠的医院吗？](https://pet.japanmedai.com/qa/hamster-sudden-not-eating-exotic-vet/) — 仓鼠·急症与意外
+- [仓鼠屁股湿、毛粘在一起，能先等几天吗？](https://pet.japanmedai.com/qa/hamster-wet-bottom-wet-tail/) — 仓鼠·消化与营养
+- [仓鼠身上长了包，主人怎么记录生长速度？](https://pet.japanmedai.com/qa/hamster-lump-growth-record/) — 仓鼠·心脏与肿瘤
+- [仓鼠总抓痒掉毛，垫料要不要一起排查？](https://pet.japanmedai.com/qa/hamster-itching-hair-loss-bedding/) — 仓鼠·皮肤与被毛
 
 ## English edition (published pilot, 2026-12-01, 50 pages)
 
