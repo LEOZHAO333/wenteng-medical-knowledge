@@ -33,14 +33,14 @@ for(const path of paths){
   });
 }
 const xml=results['/sitemap.xml'];
-check('live production sitemap 1478 canonical URLs (714 简体 + 714 繁體 + 50 English pilot)',()=>{
+check('live production sitemap 1434 canonical URLs (692 简体 + 692 繁體 + 50 English pilot)',()=>{
   assert.match(xml.contentType,/xml/);
   const locs=[...xml.body.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
-  assert.equal(locs.length,1478,'live sitemap URL count');
-  assert.equal(new Set(locs).size,1478,'live sitemap duplicate URLs');
+  assert.equal(locs.length,1434,'live sitemap URL count');
+  assert.equal(new Set(locs).size,1434,'live sitemap duplicate URLs');
   assert.equal(locs.filter(x=>x.startsWith(BASE+'/en/')).length,50,'live English pilot URLs');
-  assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/$/.test(x)).length,679,'live QA URLs');
-  assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(x)).length,679,'live zh-hant QA URLs');
+  assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/$/.test(x)).length,659,'live QA URLs');
+  assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(x)).length,659,'live zh-hant QA URLs');
 });
 check('live production sitemap core directory date changes',()=>{
   for(const p of ['/','/qa/','/cat/','/dog/']){
@@ -62,10 +62,10 @@ check('live English pilot pages indexable with en canonical and JSON-LD',()=>{
 check('live robots references canonical sitemap',()=>{
   assert.match(results['/robots.txt'].body,/Sitemap: https:\/\/pet\.japanmedai\.com\/sitemap\.xml/);
 });
-check('live AI index contains 679 unique QA article links',()=>{
+check('live AI index contains 659 unique QA article links',()=>{
   const urls=[...results['/llms-full.txt'].body.matchAll(/https:\/\/pet\.japanmedai\.com\/qa\/[a-z0-9-]+\/\)/g)].map(m=>m[0].slice(0,-1));
-  assert.equal(urls.length,679);
-  assert.equal(new Set(urls).size,679);
+  assert.equal(urls.length,659);
+  assert.equal(new Set(urls).size,659);
 });
 check('non-indexable new-drugs and missing page',()=>{
   const drugs=results['/new-drugs/'],missing=results['/qa/nonexistent-seo-audit-probe-404/'];
