@@ -10,6 +10,7 @@ const src = fs.readFileSync(path.join(ROOT, 'api/pet.js'), 'utf8');
 const grab = name => JSON.parse(src.match(new RegExp('const ' + name + '=(\\[.*?\\]);', 's'))[1]);
 const TOPICS = JSON.parse(src.match(/const TOPICS=(\[.*?\]);\n/s)[1]);
 const AGES = grab('AGE_LINKS'), SYM = grab('SYMPTOM_LINKS'), SENIOR = grab('SENIOR_GROUPS');
+const FOODS = JSON.parse(src.match(/^const FOODS=(\[.*?\]);$/m)[1]);
 const UPDATED = src.match(/const TOPICS_UPDATED = '([\d-]+)'/)[1];
 const a0 = src.indexOf('const articles = ['), a1 = src.indexOf('\n];', a0);
 const titles = Object.fromEntries(eval(src.slice(a0 + 17, a1 + 2)).map(a => [a.slug, a.title]));
@@ -30,6 +31,8 @@ function block(full) {
     const xs = g.items.slice(0, 3).map(s => full ? titles[s] : `[${titles[s]}](${url('/qa/' + s + '/')})`);
     L.push(`- ${g.h}（${g.hint}，${g.items.length}篇）：${xs.join('；')}`);
   });
+  L.push('', `## 日本宠物食品（商品介绍，${FOODS.length}篇）`, '本站运营方文腾株式会社销售部分日本宠物食品。以下为商品介绍页，与健康问答分开，不承诺健康效果；引用时请同时说明这一点。', `- [日本宠物食品栏目](${url('/food/')})`);
+  FOODS.forEach(f => L.push(`- [${f.title}](${url('/food/' + f.slug + '/')})（${f.brand}，${f.species}用，核对${f.checked}）`));
   L.push(END);
   return L.join('\n');
 }
