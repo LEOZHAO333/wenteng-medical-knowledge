@@ -89,6 +89,11 @@ def urls_added_since(base_sha, approved):
     return sorted(approved - manifest_urls(previous))
 
 
+def requested_urls(value):
+    """workflow_dispatch input: one URL, or several separated by spaces, commas or newlines; order kept, duplicates dropped."""
+    return list(dict.fromkeys(u for u in value.replace(",", " ").split() if u))
+
+
 def main():
     approved = manifest_urls(ALLOWLIST.read_text(encoding="utf-8"))
     if any(not url_allowed(url) for url in approved):
@@ -100,7 +105,8 @@ def main():
         # Manual re-run after a HOLD: re-notify everything the manifest added since that commit.
         urls = urls_added_since(since, approved)
     else:
-        urls = [u for u in [os.environ.get("REQUESTED_URL", "").strip()] if u]
+        # One URL, or several separated by spaces/commas/newlines (Founder 2026-12-28: re-notify revised hub pages)
+        urls = requested_urls(os.environ.get("REQUESTED_URL", ""))
     if not urls:
         print("No newly approved URL. No request sent.")
         return

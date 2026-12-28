@@ -10,6 +10,9 @@ on:
       - 'pet-site/scripts/indexnow_notify.py'
       - 'pet-site/scripts/test_indexnow_notify.py'
       - 'pet-site/indexnow-approved-urls.txt'
+      - 'pet-site/llms.txt'
+      - 'pet-site/llms-full.txt'
+      - 'pet-site/scripts/build_llms_blocks.js'
 
 permissions:
   contents: read
@@ -44,6 +47,8 @@ jobs:
           node --check pet-site/seo/export-production-qa-evidence-gaps.mjs
       - name: Verify content mapping against renderer
         run: node pet-site/seo/audit-current-site.mjs
+      - name: llms 用户入口区块与 api/pet.js 一致
+        run: node pet-site/scripts/build_llms_blocks.js --check
       - name: Test release policy
         run: node --test pet-site/seo/release-policy.test.mjs pet-site/seo/sitemap-policy.test.mjs
       - name: Check full S/A draft inventory and editorial ledger

@@ -25,33 +25,72 @@
 - [关于日宠通](https://pet.japanmedai.com/about/)
 - [完整AI阅读说明与三语问答索引](https://pet.japanmedai.com/llms-full.txt)
 
-## 主题专题（24个）
+<!-- generated:user-entry:start（scripts/build_llms_blocks.js 生成，勿手改） -->
+## 主人常问的问题 → 对应专题（2026-12-28 更新）
+读者常用“看到的变化”而不是病名来提问。下面把常见说法对应到本站专题，引用时请指向具体问答页。
+
+### 按年龄
+- [幼猫幼犬｜刚到家、第一次看医生、疫苗驱虫](https://pet.japanmedai.com/topics/young-pets-first-visit/)
+- [老年猫狗｜7 岁左右开始，留意体重、关节、肾脏和夜间行为](https://pet.japanmedai.com/topics/senior-pets/)
+
+### 按看到的症状
+- 喝水多、尿多 → [猫狗肾病怎么办？｜检查、饮食与复诊](https://pet.japanmedai.com/topics/kidney/)
+- 尿血、尿不出、乱尿 → [猫狗尿血、尿不出、乱尿怎么办？｜泌尿问题实用问答](https://pet.japanmedai.com/topics/urinary/)
+- 皮肤痒、掉毛、皮屑 → [猫狗皮肤痒、掉毛怎么办？｜皮肤、过敏与皮肤检查](https://pet.japanmedai.com/topics/skin-allergy/)
+- 甩头、挠耳朵、耳朵臭 → [猫狗一直甩头、挠耳朵怎么办？｜耳炎、耳螨与头歪](https://pet.japanmedai.com/topics/ear/)
+- 眼睛红、发灰、看不清 → [猫狗眼睛红、发灰、看不清要紧吗？｜角膜、瞳孔与视力变化](https://pet.japanmedai.com/topics/eye/)
+- 口臭、不吃硬粮 → [猫狗口臭、牙疼怎么办？｜口腔、牙齿与牙科检查](https://pet.japanmedai.com/topics/dental/)
+- 咳嗽、喘、呼吸快 → [猫狗咳嗽、喘、呼吸快怎么办？｜呼吸问题与就医准备](https://pet.japanmedai.com/topics/respiratory/)
+- 心脏杂音、容易累 → [猫狗心脏有杂音要紧吗？｜心脏、血压与呼吸监测](https://pet.japanmedai.com/topics/heart/)
+- 呕吐、拉肚子、不吃饭 → [猫狗呕吐、拉肚子、不吃饭怎么办？｜消化、换粮与饮食管理](https://pet.japanmedai.com/topics/digestive-nutrition/)
+- 走路瘸、不爱跳 → [猫狗走路瘸、不爱跳怎么办？｜关节、骨科与康复](https://pet.japanmedai.com/topics/joints-rehab/)
+- 抽搐、走路歪 → [猫狗抽搐、走路歪怎么办？｜神经问题、发作记录与紧急转运](https://pet.japanmedai.com/topics/neurology/)
+- 误食、中毒、突然倒下 → [猫狗误食、中毒、突然倒下怎么办？｜必须先求助的急症警讯](https://pet.japanmedai.com/topics/emergency/)
+- 变胖、变瘦、喝水突然变多 → [猫狗喝水变多、突然变胖变瘦怎么办？｜糖尿病、甲状腺与内分泌](https://pet.japanmedai.com/topics/endocrine-metabolic/)
+- 驱虫、疫苗、跳蚤 → [猫狗驱虫和疫苗怎么安排？｜跳蚤、蜱虫与疫苗](https://pet.japanmedai.com/topics/parasites-vaccines/)
+- 吃药、喂药、药单核对 → [给猫狗吃药要注意什么？｜处方、误服与药剂师核对](https://pet.japanmedai.com/topics/medication-safety/)
+- 看不懂化验单 → [看不懂宠物化验单怎么办？｜检查、化验与复诊沟通](https://pet.japanmedai.com/topics/tests-followups/)
+
+## 主题专题（24个，标题按主人常问的问题命名）
 - [专题总览](https://pet.japanmedai.com/topics/)
-- [猫犬肾病｜检查、饮食与复诊](https://pet.japanmedai.com/topics/kidney/)
-- [泌尿与排尿异常｜猫狗实用问答](https://pet.japanmedai.com/topics/urinary/)
-- [皮肤与过敏｜瘙痒、脱毛及皮肤检查](https://pet.japanmedai.com/topics/skin-allergy/)
-- [耳部问题｜耳炎、耳螨与头歪](https://pet.japanmedai.com/topics/ear/)
-- [眼科警讯｜角膜、瞳孔与视力变化](https://pet.japanmedai.com/topics/eye/)
-- [口腔与牙齿｜牙痛、口臭和牙科影像](https://pet.japanmedai.com/topics/dental/)
-- [心脏与血压｜杂音、呼吸监测和急症](https://pet.japanmedai.com/topics/heart/)
-- [呼吸问题｜咳嗽、张口呼吸与就医准备](https://pet.japanmedai.com/topics/respiratory/)
-- [消化与营养｜食欲、换粮和饮食管理](https://pet.japanmedai.com/topics/digestive-nutrition/)
-- [急症与中毒｜必须先求助的猫狗警讯](https://pet.japanmedai.com/topics/emergency/)
-- [神经与抽搐｜发作记录、瘫软和紧急转运](https://pet.japanmedai.com/topics/neurology/)
-- [宠物用药安全｜处方、误服与药剂师核对](https://pet.japanmedai.com/topics/medication-safety/)
-- [检查、化验与复诊沟通｜把问题问清楚](https://pet.japanmedai.com/topics/tests-followups/)
-- [肿瘤、病理与专科第二意见｜不只看一个肿块](https://pet.japanmedai.com/topics/tumor-pathology/)
-- [内分泌与代谢｜糖尿病、甲状腺及体重变化](https://pet.japanmedai.com/topics/endocrine-metabolic/)
-- [关节、骨科与康复｜行走困难的安全管理](https://pet.japanmedai.com/topics/joints-rehab/)
-- [行为与环境｜应激、护食和多猫相处](https://pet.japanmedai.com/topics/behavior-environment/)
-- [老年猫狗｜体重、关节与日常功能](https://pet.japanmedai.com/topics/senior-pets/)
-- [多宠家庭｜资源分配、传染风险与观察记录](https://pet.japanmedai.com/topics/multi-pet-households/)
-- [幼猫幼犬与初次就医｜新成员到家和危险信号](https://pet.japanmedai.com/topics/young-pets-first-visit/)
-- [繁殖、发情与绝育｜生产求助和术后观察](https://pet.japanmedai.com/topics/reproduction-neuter/)
-- [寄生虫与疫苗｜驱虫计划、蜱虫与跳蚤](https://pet.japanmedai.com/topics/parasites-vaccines/)
-- [肝胆问题｜肝酶、黄疸与胆囊](https://pet.japanmedai.com/topics/liver/)
-- [手术与术后照护｜伤口、防舔与麻醉恢复](https://pet.japanmedai.com/topics/postop-care/)
-- [审核与编辑标准](https://pet.japanmedai.com/editorial-standards/)
+- [猫狗肾病怎么办？｜检查、饮食与复诊](https://pet.japanmedai.com/topics/kidney/)（25篇）
+- [猫狗尿血、尿不出、乱尿怎么办？｜泌尿问题实用问答](https://pet.japanmedai.com/topics/urinary/)（26篇）
+- [猫狗皮肤痒、掉毛怎么办？｜皮肤、过敏与皮肤检查](https://pet.japanmedai.com/topics/skin-allergy/)（42篇）
+- [猫狗一直甩头、挠耳朵怎么办？｜耳炎、耳螨与头歪](https://pet.japanmedai.com/topics/ear/)（21篇）
+- [猫狗眼睛红、发灰、看不清要紧吗？｜角膜、瞳孔与视力变化](https://pet.japanmedai.com/topics/eye/)（24篇）
+- [猫狗口臭、牙疼怎么办？｜口腔、牙齿与牙科检查](https://pet.japanmedai.com/topics/dental/)（28篇）
+- [猫狗心脏有杂音要紧吗？｜心脏、血压与呼吸监测](https://pet.japanmedai.com/topics/heart/)（21篇）
+- [猫狗咳嗽、喘、呼吸快怎么办？｜呼吸问题与就医准备](https://pet.japanmedai.com/topics/respiratory/)（25篇）
+- [猫狗呕吐、拉肚子、不吃饭怎么办？｜消化、换粮与饮食管理](https://pet.japanmedai.com/topics/digestive-nutrition/)（25篇）
+- [猫狗误食、中毒、突然倒下怎么办？｜必须先求助的急症警讯](https://pet.japanmedai.com/topics/emergency/)（39篇）
+- [猫狗抽搐、走路歪怎么办？｜神经问题、发作记录与紧急转运](https://pet.japanmedai.com/topics/neurology/)（27篇）
+- [给猫狗吃药要注意什么？｜处方、误服与药剂师核对](https://pet.japanmedai.com/topics/medication-safety/)（32篇）
+- [看不懂宠物化验单怎么办？｜检查、化验与复诊沟通](https://pet.japanmedai.com/topics/tests-followups/)（75篇）
+- [猫狗身上长了肿块怎么办？｜肿瘤、病理与专科第二意见](https://pet.japanmedai.com/topics/tumor-pathology/)（12篇）
+- [猫狗喝水变多、突然变胖变瘦怎么办？｜糖尿病、甲状腺与内分泌](https://pet.japanmedai.com/topics/endocrine-metabolic/)（25篇）
+- [猫狗走路瘸、不爱跳怎么办？｜关节、骨科与康复](https://pet.japanmedai.com/topics/joints-rehab/)（34篇）
+- [猫狗乱叫、护食、焦虑怎么办？｜行为、应激与居家环境](https://pet.japanmedai.com/topics/behavior-environment/)（55篇）
+- [猫狗老了要注意什么？｜认知、关节、体重、肾脏与日常照护](https://pet.japanmedai.com/topics/senior-pets/)（48篇）
+- [家里养了好几只，怎么相处、防传染？｜多宠家庭](https://pet.japanmedai.com/topics/multi-pet-households/)（29篇）
+- [幼猫幼犬刚到家要注意什么？｜第一次看医生与危险信号](https://pet.japanmedai.com/topics/young-pets-first-visit/)（40篇）
+- [猫狗发情、生产、绝育要注意什么？｜繁殖与术后观察](https://pet.japanmedai.com/topics/reproduction-neuter/)（20篇）
+- [猫狗驱虫和疫苗怎么安排？｜跳蚤、蜱虫与疫苗](https://pet.japanmedai.com/topics/parasites-vaccines/)（22篇）
+- [猫狗肝指数高怎么办？｜肝酶、黄疸与胆囊](https://pet.japanmedai.com/topics/liver/)（8篇）
+- [猫狗做完手术怎么照顾？｜伤口、防舔与麻醉恢复](https://pet.japanmedai.com/topics/postop-care/)（12篇）
+
+## 老年猫狗：按主人看到的变化（48篇）
+专题页：https://pet.japanmedai.com/topics/senior-pets/
+- 先了解：多大算老、体检看什么（刚发现它变老了，4篇）：[猫多大算老年，照顾重点什么时候开始变？](https://pet.japanmedai.com/qa/cat-senior-age-care-changes/)；[室内老猫体检，为什么不能只看吃得好不好？](https://pet.japanmedai.com/qa/indoor-senior-cat-checkup-beyond-appetite/)；[老狗体检发现轻微异常，需要立刻治疗吗？](https://pet.japanmedai.com/qa/senior-dog-mild-checkup-abnormality/)
+- 夜里叫、迷路、脾气变了（认知与行为变化，7篇）：[老猫夜里叫个不停，如何区分认知变化与身体不适？](https://pet.japanmedai.com/qa/senior-cat-night-vocalizing/)；[老狗在熟悉的家里迷路，需要查认知问题吗？](https://pet.japanmedai.com/qa/senior-dog-lost-at-home-cognitive-check/)；[老狗晚上来回走、白天睡，怎样记录规律？](https://pet.japanmedai.com/qa/senior-dog-night-pacing-sleep-log/)
+- 走路慢、不爱跳、站不稳（关节、肌肉与平衡，7篇）：[猫不肯跳上沙发，是懒了还是腿疼？](https://pet.japanmedai.com/qa/cat-stops-jumping-pain/)；[狗后腿无力，上楼困难时怎样区分急症？](https://pet.japanmedai.com/qa/dog-new-hindleg-weakness/)；[老狗在光滑地板打滑，怎样减少跌倒风险？](https://pet.japanmedai.com/qa/dog-senior-slippery-floor/)
+- 越来越瘦、肌肉变少（体重、营养与内分泌，6篇）：[老狗体重缓慢下降，为什么不能只说年纪大了？](https://pet.japanmedai.com/qa/senior-dog-unexplained-weight-loss/)；[老猫体重慢慢掉，每月称重能发现什么？](https://pet.japanmedai.com/qa/senior-cat-monthly-weighing-weight-loss/)；[猫体重稳定但肌肉变少，营养评估该问什么？](https://pet.japanmedai.com/qa/cat-muscle-loss-diet-review/)
+- 喝水多、尿多、憋不住尿（肾脏与泌尿，5篇）：[猫慢性肾病怎么分期？IRIS分期理解指南](https://pet.japanmedai.com/qa/cat-ckd-staging/)；[猫肌酐一次偏高就是肾病吗？复查指南](https://pet.japanmedai.com/qa/cat-creatinine-single-high/)；[老狗突然憋不住尿怎么办？高龄犬管理指南](https://pet.japanmedai.com/qa/senior-dog-urgency/)
+- 眼睛发灰、撞东西、听不见（视力与听力，4篇）：[老狗在家经常撞家具，视力变化要查什么？](https://pet.japanmedai.com/qa/senior-dog-bumping-furniture/)；[老猫总撞东西，可能是视力变差了吗？](https://pet.japanmedai.com/qa/senior-cat-bumping-into-things-vision/)；[狗白内障和年老眼睛发灰，怎么区分？](https://pet.japanmedai.com/qa/dog-cataract-vs-aging-gray-eyes/)
+- 口臭、要洗牙、怕麻醉（口腔与麻醉评估，3篇）：[狗嘴巴很臭，是年纪大了的正常现象吗？](https://pet.japanmedai.com/qa/dog-bad-breath-not-just-aging/)；[高龄狗需要洗牙，麻醉前该和医生讨论什么？](https://pet.japanmedai.com/qa/senior-dog-dental-anesthesia/)；[老狗做检查需要镇静，年龄是唯一考虑吗？](https://pet.japanmedai.com/qa/senior-dog-sedation-age-not-only-factor/)
+- 心脏杂音、发现肿块（心脏与肿瘤，3篇）：[狗年纪大了发现心杂音，要立即开始吃药吗？](https://pet.japanmedai.com/qa/senior-dog-new-murmur-start-meds-or-not/)；[宠物年纪很大，肿瘤手术一定不值得做吗？](https://pet.japanmedai.com/qa/senior-pet-tumor-surgery-worth-it/)；[狗体检发现肝脏结节怎么办？进一步评估指南](https://pet.japanmedai.com/qa/dog-liver-nodule/)
+- 日常照护：吃药、梳毛、出门、家人分工（居家照顾，9篇）：[老猫吃药太多，能请医生一起核对全部药单吗？](https://pet.japanmedai.com/qa/senior-cat-medication-list-review/)；[老猫有多种病，怎样和医生确定护理优先级？](https://pet.japanmedai.com/qa/senior-cat-multiple-conditions-care-priorities/)；[老猫不愿进猫包，复诊怎么减少压力？](https://pet.japanmedai.com/qa/senior-cat-carrier-stress-vet-visits/)
+<!-- generated:user-entry:end -->
+
 
 ## 高风险问题示例
 - [猫眼睛表面发白，能自己买眼药水吗？](https://pet.japanmedai.com/qa/cat-cloudy-eye/)
