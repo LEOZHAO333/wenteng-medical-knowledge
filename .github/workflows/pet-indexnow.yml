@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       url:
-        description: "Exactly one approved, already-public URL (leave empty when using since_sha)"
+        description: "One or more approved, already-public URLs separated by spaces or commas (leave empty when using since_sha)"
         required: false
         default: ""
         type: string

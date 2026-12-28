@@ -45,6 +45,12 @@ class CheckPage(unittest.TestCase):
 
 
 class Manifest(unittest.TestCase):
+    def test_requested_urls_accepts_several(self):
+        self.assertEqual(n.requested_urls(''), [])
+        self.assertEqual(n.requested_urls(' https://pet.japanmedai.com/ '), ['https://pet.japanmedai.com/'])
+        self.assertEqual(n.requested_urls('https://pet.japanmedai.com/,https://pet.japanmedai.com/cat/\nhttps://pet.japanmedai.com/ https://pet.japanmedai.com/dog/'),
+                         ['https://pet.japanmedai.com/', 'https://pet.japanmedai.com/cat/', 'https://pet.japanmedai.com/dog/'])
+
     def test_manifest_urls_all_allowed_and_within_batch(self):
         text = (pathlib.Path(__file__).resolve().parent.parent / "indexnow-approved-urls.txt").read_text(encoding="utf-8")
         urls = n.manifest_urls(text)
