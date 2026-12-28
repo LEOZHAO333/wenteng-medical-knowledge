@@ -56,7 +56,8 @@ check('production sitemap HTTP response and 1478 URL entries (714 简体 + 714 �
   assert.ok(links.every(x=>x.url.startsWith(BASE+'/')));
 });
 check('four updated directory lastmod, About unchanged',()=>{
-  for(const p of ['', 'cat/', 'dog/', 'qa/'])assert.equal(byUrl.get(BASE+'/'+p),'2026-12-01',p);
+  for(const p of ['', 'cat/', 'dog/'])assert.equal(byUrl.get(BASE+'/'+p),'2026-12-28',p);
+  assert.equal(byUrl.get(BASE+'/qa/'),'2026-12-01','qa/');
   assert.equal(byUrl.get(BASE+'/about/'),'2026-10-17');
 });
 check('679 article URL records resolve to HTTP 200 and correct canonical',()=>{

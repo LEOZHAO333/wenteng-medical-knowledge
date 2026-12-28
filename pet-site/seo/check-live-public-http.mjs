@@ -43,9 +43,10 @@ check('live production sitemap 1478 canonical URLs (714 简体 + 714 繁體 + 50
   assert.equal(locs.filter(x=>/^https:\/\/pet\.japanmedai\.com\/zh-hant\/qa\/[a-z0-9-]+\/$/.test(x)).length,679,'live zh-hant QA URLs');
 });
 check('live production sitemap core directory date changes',()=>{
-  for(const p of ['/','/qa/','/cat/','/dog/']){
-    assert.ok(xml.body.includes('<loc>'+BASE+p+'</loc><lastmod>2026-12-01</lastmod>'),'missing core date '+p);
+  for(const p of ['/','/cat/','/dog/']){
+    assert.ok(xml.body.includes('<loc>'+BASE+p+'</loc><lastmod>2026-12-28</lastmod>'),'missing core date '+p);
   }
+  assert.ok(xml.body.includes('<loc>'+BASE+'/qa/</loc><lastmod>2026-12-01</lastmod>'),'missing core date /qa/');
   assert.ok(xml.body.includes('<loc>'+BASE+'/about/</loc><lastmod>2026-10-17</lastmod>'));
 });
 check('live English pilot pages indexable with en canonical and JSON-LD',()=>{
