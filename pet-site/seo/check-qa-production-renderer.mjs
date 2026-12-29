@@ -44,11 +44,11 @@ const sitemap=render(prod,'sitemap.xml');
 const links=extractSitemap(sitemap.body);
 const byUrl=new Map(links.map(x=>[x.url,x.lastmod]));
 
-check('production sitemap HTTP response and 1480 URL entries (715 简体 + 715 繁體 + 50 English pilot)',()=>{
+check('production sitemap HTTP response and 1618 URL entries (784 简体 + 784 繁體 + 50 English pilot)',()=>{
   assert.equal(sitemap.statusCode,200);
   assert.match(sitemap.headers['content-type'],/application\/xml/);
-  assert.equal(links.length,1480);
-  assert.equal(byUrl.size,1480,'duplicate sitemap URL');
+  assert.equal(links.length,1618);
+  assert.equal(byUrl.size,1618,'duplicate sitemap URL');
   assert.equal(links.filter(x=>x.url.startsWith(BASE+'/en/')).length,50);
   assert.equal(links.filter(x=>isEnArticleUrl(x.url)).length,47);
   assert.equal(links.filter(x=>isArticleUrl(x.url)).length,679);
@@ -122,7 +122,7 @@ check('繁體版 /zh-hant/ twins: every sitemap URL renders with zh-Hant canonic
   process.env.VERCEL_ENV='production';delete require.cache[hantPath];
   const hant=require(hantPath);
   const hantLinks=links.filter(x=>x.url.startsWith(BASE+'/zh-hant/'));
-  assert.equal(hantLinks.length,715);
+  assert.equal(hantLinks.length,784);
   for(const {url} of hantLinks){
     const rel=url.slice((BASE+'/zh-hant/').length).replace(/\/$/,'');
     const page=render(hant,rel);
