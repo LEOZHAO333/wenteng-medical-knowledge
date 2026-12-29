@@ -279,6 +279,7 @@ https://pet.japanmedai.com/qa/puppy-teething-chew-toy-safety/
 # 2026-11-14 Founder 批准：日本宠物食品栏目
 https://pet.japanmedai.com/food/
 https://pet.japanmedai.com/food/mamacook-cat-freeze-dried-chicken/
+https://pet.japanmedai.com/food/mamacook-cat-freeze-dried-fish/
 https://pet.japanmedai.com/qa/pet-normal-tests-persistent-symptoms/
 https://pet.japanmedai.com/qa/pet-recheck-same-test-purpose/
 https://pet.japanmedai.com/qa/pet-staged-tests-by-urgency/
@@ -389,6 +390,7 @@ https://pet.japanmedai.com/topics/postop-care/
 https://pet.japanmedai.com/zh-hant/topics/postop-care/
 https://pet.japanmedai.com/zh-hant/food/
 https://pet.japanmedai.com/zh-hant/food/mamacook-cat-freeze-dried-chicken/
+https://pet.japanmedai.com/zh-hant/food/mamacook-cat-freeze-dried-fish/
 https://pet.japanmedai.com/zh-hant/qa/cat-dandruff/
 https://pet.japanmedai.com/zh-hant/qa/cat-belly-hair-loss/
 https://pet.japanmedai.com/zh-hant/qa/cat-ear-thinning/
