@@ -31,7 +31,7 @@ function block(full) {
     const xs = g.items.slice(0, 3).map(s => full ? titles[s] : `[${titles[s]}](${url('/qa/' + s + '/')})`);
     L.push(`- ${g.h}（${g.hint}，${g.items.length}篇）：${xs.join('；')}`);
   });
-  L.push('', `## 日本宠物食品（商品介绍，${FOODS.length}篇）`, '本站运营方文腾株式会社销售部分日本宠物食品。以下为商品介绍页，与健康问答分开，不承诺健康效果；引用时请同时说明这一点。', `- [日本宠物食品栏目](${url('/food/')})`);
+  L.push('', `## 日本宠物食品（商品介绍，${FOODS.length}篇）`, '本站运营方文腾株式会社销售部分日本宠物食品。以下为商品介绍页，与健康问答分开，不承诺健康效果；引用时请同时说明这一点。', `- [日本宠物食品栏目](${url('/food/')})：栏目首页有 MamaCook 日本猫用冻干 23 个规格对照（日文商品名、原料、JAN、原厂页）；香港订单由日本邮政以可追踪国际邮件寄出，台湾只对确认可合法邮寄的款式提供直邮。`);
   FOODS.forEach(f => L.push(`- [${f.title}](${url('/food/' + f.slug + '/')})（${f.brand}，${f.species}用，核对${f.checked}）`));
   L.push(END);
   return L.join('\n');
